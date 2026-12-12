@@ -1,0 +1,36 @@
+{
+  "case_id": "C0008",
+  "doc_types": {
+    "D0019": "id_card",
+    "D0020": "address_proof"
+  },
+  "extracted": {
+    "D0019": {
+      "name": "Vikram Patel",
+      "dob": "1984-04-21",
+      "doc_date": null,
+      "monthly_income_inr": null,
+      "id_type": "aadhaar",
+      "id_number": "XXXX XXXX 3961"
+    },
+    "D0020": {
+      "name": "Vikram Patel",
+      "dob": null,
+      "doc_date": "2026-09-02",
+      "monthly_income_inr": null,
+      "id_type": null,
+      "id_number": null
+    }
+  },
+  "unmasked_aadhaar_docs": [],
+  "name_scores": {
+    "patel vikram": 1.0
+  },
+  "id_format_checks": [],
+  "failed_docs": {},
+  "classified_by_keywords": [
+    "D0019",
+    "D0020"
+  ],
+  "extracted_by_regex": true
+}

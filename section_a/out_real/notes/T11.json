@@ -1,0 +1,47 @@
+{
+  "case_id": "C0011",
+  "doc_types": {
+    "D0027": "id_card",
+    "D0028": "address_proof",
+    "D0029": "salary_slip"
+  },
+  "extracted": {
+    "D0027": {
+      "name": "Pooja Desai",
+      "dob": "1991-10-28",
+      "doc_date": null,
+      "monthly_income_inr": null,
+      "id_type": "aadhaar",
+      "id_number": "XXXX XXXX 8005"
+    },
+    "D0028": {
+      "name": "Pooja Desai",
+      "dob": null,
+      "doc_date": "2026-11-11",
+      "monthly_income_inr": null,
+      "id_type": null,
+      "id_number": null
+    },
+    "D0029": {
+      "name": "Rahul Sharma",
+      "dob": null,
+      "doc_date": null,
+      "monthly_income_inr": 90000.0,
+      "id_type": null,
+      "id_number": null
+    }
+  },
+  "unmasked_aadhaar_docs": [],
+  "name_scores": {
+    "desai pooja": 1.0,
+    "desai pooja | rahul sharma": 0.3478
+  },
+  "id_format_checks": [],
+  "failed_docs": {},
+  "classified_by_keywords": [
+    "D0027",
+    "D0028",
+    "D0029"
+  ],
+  "extracted_by_regex": true
+}

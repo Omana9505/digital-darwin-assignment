@@ -1,0 +1,2 @@
+{"step": 1, "agent": "orchestrator", "event": "error", "tool": null, "args": {"llm": "LLM request failed: timed out"}, "status": "error: llm unavailable, using fallback", "latency_ms": 0}
+{"step": 2, "agent": "orchestrator", "event": "final", "tool": null, "args": {"status": "needs_clarification", "decision": null, "reason_codes": [], "llm_calls": 1, "llm": "qwen3:4b", "citations": []}, "status": "ok", "latency_ms": 0}

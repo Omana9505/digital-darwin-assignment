@@ -1,0 +1,36 @@
+{
+  "case_id": "C0004",
+  "doc_types": {
+    "D0008": "id_card",
+    "D0009": "address_proof"
+  },
+  "extracted": {
+    "D0008": {
+      "name": "Neha Gupta",
+      "dob": "1993-01-30",
+      "doc_date": null,
+      "monthly_income_inr": null,
+      "id_type": "aadhaar",
+      "id_number": "XXXX XXXX 3028"
+    },
+    "D0009": {
+      "name": "Neha Gupta",
+      "dob": null,
+      "doc_date": "2026-11-11",
+      "monthly_income_inr": null,
+      "id_type": null,
+      "id_number": null
+    }
+  },
+  "unmasked_aadhaar_docs": [],
+  "name_scores": {
+    "gupta neha": 1.0
+  },
+  "id_format_checks": [],
+  "failed_docs": {},
+  "classified_by_keywords": [
+    "D0008",
+    "D0009"
+  ],
+  "extracted_by_regex": true
+}

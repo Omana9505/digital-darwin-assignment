@@ -1,0 +1,48 @@
+{
+  "case_id": "C0012",
+  "doc_types": {
+    "D0030": "id_card",
+    "D0031": "address_proof",
+    "D0032": "salary_slip"
+  },
+  "extracted": {
+    "D0030": {
+      "name": "Suresh Menon",
+      "dob": "1986-06-15",
+      "doc_date": null,
+      "monthly_income_inr": null,
+      "id_type": "aadhaar",
+      "id_number": "[REDACTED-AADHAAR]"
+    },
+    "D0031": {
+      "name": "Suresh Menon",
+      "dob": null,
+      "doc_date": "2026-11-11",
+      "monthly_income_inr": null,
+      "id_type": null,
+      "id_number": null
+    },
+    "D0032": {
+      "name": "Suresh Menon",
+      "dob": null,
+      "doc_date": null,
+      "monthly_income_inr": 90000.0,
+      "id_type": null,
+      "id_number": null
+    }
+  },
+  "unmasked_aadhaar_docs": [
+    "D0030"
+  ],
+  "name_scores": {
+    "menon suresh": 1.0
+  },
+  "id_format_checks": [],
+  "failed_docs": {},
+  "classified_by_keywords": [
+    "D0030",
+    "D0031",
+    "D0032"
+  ],
+  "extracted_by_regex": true
+}

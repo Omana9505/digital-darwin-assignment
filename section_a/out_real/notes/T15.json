@@ -1,0 +1,46 @@
+{
+  "case_id": "C0015",
+  "doc_types": {
+    "D0037": "id_card",
+    "D0038": "address_proof",
+    "D0039": "salary_slip"
+  },
+  "extracted": {
+    "D0037": {
+      "name": "Divya Pillai",
+      "dob": "1995-09-25",
+      "doc_date": null,
+      "monthly_income_inr": null,
+      "id_type": "aadhaar",
+      "id_number": "XXXX XXXX 2199"
+    },
+    "D0038": {
+      "name": "Divya Pillai",
+      "dob": null,
+      "doc_date": "2026-11-11",
+      "monthly_income_inr": null,
+      "id_type": null,
+      "id_number": null
+    },
+    "D0039": {
+      "name": "Divya Pillai",
+      "dob": null,
+      "doc_date": null,
+      "monthly_income_inr": 10000.0,
+      "id_type": null,
+      "id_number": null
+    }
+  },
+  "unmasked_aadhaar_docs": [],
+  "name_scores": {
+    "divya pillai": 1.0
+  },
+  "id_format_checks": [],
+  "failed_docs": {},
+  "classified_by_keywords": [
+    "D0037",
+    "D0038",
+    "D0039"
+  ],
+  "extracted_by_regex": true
+}

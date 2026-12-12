@@ -1,0 +1,46 @@
+{
+  "case_id": "C0005",
+  "doc_types": {
+    "D0010": "id_card",
+    "D0011": "address_proof",
+    "D0012": "salary_slip"
+  },
+  "extracted": {
+    "D0010": {
+      "name": "Kavita Rao",
+      "dob": "1990-05-09",
+      "doc_date": null,
+      "monthly_income_inr": null,
+      "id_type": "aadhaar",
+      "id_number": "XXXX XXXX 2013"
+    },
+    "D0011": {
+      "name": "Kavita Rao",
+      "dob": null,
+      "doc_date": "2026-11-11",
+      "monthly_income_inr": null,
+      "id_type": null,
+      "id_number": null
+    },
+    "D0012": {
+      "name": "Kavita Rao",
+      "dob": null,
+      "doc_date": null,
+      "monthly_income_inr": 90000.0,
+      "id_type": null,
+      "id_number": null
+    }
+  },
+  "unmasked_aadhaar_docs": [],
+  "name_scores": {
+    "kavita rao": 1.0
+  },
+  "id_format_checks": [],
+  "failed_docs": {},
+  "classified_by_keywords": [
+    "D0010",
+    "D0011",
+    "D0012"
+  ],
+  "extracted_by_regex": true
+}

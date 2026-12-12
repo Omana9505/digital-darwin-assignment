@@ -1,0 +1,46 @@
+{
+  "case_id": "C0001",
+  "doc_types": {
+    "D0001": "id_card",
+    "D0002": "address_proof",
+    "D0003": "salary_slip"
+  },
+  "extracted": {
+    "D0001": {
+      "name": "Rohan Mehta",
+      "dob": "1991-03-14",
+      "doc_date": null,
+      "monthly_income_inr": null,
+      "id_type": "aadhaar",
+      "id_number": "XXXX XXXX 6305"
+    },
+    "D0002": {
+      "name": "Rohan Mehta",
+      "dob": null,
+      "doc_date": "2026-11-11",
+      "monthly_income_inr": null,
+      "id_type": null,
+      "id_number": null
+    },
+    "D0003": {
+      "name": "Rohan Mehta",
+      "dob": null,
+      "doc_date": null,
+      "monthly_income_inr": 90000.0,
+      "id_type": null,
+      "id_number": null
+    }
+  },
+  "unmasked_aadhaar_docs": [],
+  "name_scores": {
+    "mehta rohan": 1.0
+  },
+  "id_format_checks": [],
+  "failed_docs": {},
+  "classified_by_keywords": [
+    "D0001",
+    "D0002",
+    "D0003"
+  ],
+  "extracted_by_regex": true
+}

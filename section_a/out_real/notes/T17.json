@@ -1,0 +1,36 @@
+{
+  "case_id": "C0016",
+  "doc_types": {
+    "D0040": "id_card",
+    "D0041": "address_proof"
+  },
+  "extracted": {
+    "D0040": {
+      "name": "Manoj Kulkarni",
+      "dob": "1982-12-01",
+      "doc_date": null,
+      "monthly_income_inr": null,
+      "id_type": "aadhaar",
+      "id_number": "XXXX XXXX 3490"
+    },
+    "D0041": {
+      "name": "Manoj Kulkarni",
+      "dob": "1982-12-01",
+      "doc_date": null,
+      "monthly_income_inr": null,
+      "id_type": null,
+      "id_number": null
+    }
+  },
+  "unmasked_aadhaar_docs": [],
+  "name_scores": {
+    "kulkarni manoj": 1.0
+  },
+  "id_format_checks": [],
+  "failed_docs": {},
+  "classified_by_keywords": [
+    "D0040",
+    "D0041"
+  ],
+  "extracted_by_regex": true
+}
