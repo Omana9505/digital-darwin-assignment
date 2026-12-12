@@ -1,0 +1,34 @@
+{
+  "base": {
+    "n": 200,
+    "valid_json_pct": 100.0,
+    "field_f1": 74.41,
+    "field_precision": 71.24,
+    "field_recall": 77.87,
+    "exact_match": 7.5,
+    "per_field_accuracy": {
+      "role_category": 21.5,
+      "work_mode": 86.5,
+      "company": 89.0,
+      "location": 78.5,
+      "min_experience_years": 80.0,
+      "salary_lpa_max": 70.5
+    }
+  },
+  "finetuned": {
+    "n": 200,
+    "valid_json_pct": 100.0,
+    "field_f1": 100.0,
+    "field_precision": 100.0,
+    "field_recall": 100.0,
+    "exact_match": 100.0,
+    "per_field_accuracy": {
+      "role_category": 100.0,
+      "work_mode": 100.0,
+      "company": 100.0,
+      "location": 100.0,
+      "min_experience_years": 100.0,
+      "salary_lpa_max": 100.0
+    }
+  }
+}

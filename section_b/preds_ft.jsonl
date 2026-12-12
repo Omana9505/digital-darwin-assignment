@@ -1,0 +1,200 @@
+{"id": "test-0001", "output": {"role_category": "marketing", "work_mode": "remote", "company": "Falcon Finserv", "location": null, "min_experience_years": 2, "salary_lpa_max": null}}
+{"id": "test-0002", "output": {"role_category": "finance_hr", "work_mode": null, "company": "Swift Retail", "location": "Gurgaon", "min_experience_years": 2, "salary_lpa_max": 8.5}}
+{"id": "test-0003", "output": {"role_category": "software_engineering", "work_mode": "remote", "company": null, "location": null, "min_experience_years": 0, "salary_lpa_max": 12.5}}
+{"id": "test-0004", "output": {"role_category": "product", "work_mode": "remote", "company": "Nimbus Ventures", "location": "Surat", "min_experience_years": 3, "salary_lpa_max": 18}}
+{"id": "test-0005", "output": {"role_category": "marketing", "work_mode": "hybrid", "company": "Kaveri Technologies", "location": "Lucknow", "min_experience_years": 4, "salary_lpa_max": null}}
+{"id": "test-0006", "output": {"role_category": "data_ai", "work_mode": "onsite", "company": "Mitra Ventures", "location": null, "min_experience_years": null, "salary_lpa_max": 8}}
+{"id": "test-0007", "output": {"role_category": "product", "work_mode": "hybrid", "company": null, "location": "Mumbai", "min_experience_years": 5, "salary_lpa_max": 17}}
+{"id": "test-0008", "output": {"role_category": "design", "work_mode": "remote", "company": "Orbit Cloud", "location": null, "min_experience_years": 5, "salary_lpa_max": 19.5}}
+{"id": "test-0009", "output": {"role_category": "software_engineering", "work_mode": "onsite", "company": "Arjun Networks", "location": "Pune", "min_experience_years": 3, "salary_lpa_max": null}}
+{"id": "test-0010", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "Nova Finserv", "location": "Chandigarh", "min_experience_years": 0, "salary_lpa_max": 6}}
+{"id": "test-0011", "output": {"role_category": "operations", "work_mode": "remote", "company": "Orbit Systems", "location": "Noida", "min_experience_years": 0.5, "salary_lpa_max": 6}}
+{"id": "test-0012", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": null, "location": "Gurgaon", "min_experience_years": 10, "salary_lpa_max": 31}}
+{"id": "test-0013", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "Bharat Networks", "location": "Kochi", "min_experience_years": 1, "salary_lpa_max": 14}}
+{"id": "test-0014", "output": {"role_category": "marketing", "work_mode": "onsite", "company": "Sahara Ventures", "location": "Gurugram", "min_experience_years": 2, "salary_lpa_max": 7}}
+{"id": "test-0015", "output": {"role_category": "data_ai", "work_mode": "remote", "company": "Cobalt Analytics", "location": null, "min_experience_years": 5, "salary_lpa_max": 21.5}}
+{"id": "test-0016", "output": {"role_category": "design", "work_mode": "onsite", "company": "Rudra Retail", "location": "Bangalore", "min_experience_years": 2, "salary_lpa_max": 8}}
+{"id": "test-0017", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "Sahara Networks", "location": "Vadodara", "min_experience_years": 1, "salary_lpa_max": 9}}
+{"id": "test-0018", "output": {"role_category": "finance_hr", "work_mode": "onsite", "company": "Vayu Systems", "location": "Kochi", "min_experience_years": 0, "salary_lpa_max": null}}
+{"id": "test-0019", "output": {"role_category": "product", "work_mode": "remote", "company": "Lotus Solutions", "location": "Chandigarh", "min_experience_years": 2.5, "salary_lpa_max": 11}}
+{"id": "test-0020", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "Mitra Health", "location": null, "min_experience_years": 3, "salary_lpa_max": 11}}
+{"id": "test-0021", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": null, "location": "Gurugram", "min_experience_years": 6, "salary_lpa_max": 24}}
+{"id": "test-0022", "output": {"role_category": "operations", "work_mode": "onsite", "company": null, "location": "Chandigarh", "min_experience_years": 5, "salary_lpa_max": 12.5}}
+{"id": "test-0023", "output": {"role_category": "marketing", "work_mode": null, "company": "Trident Retail", "location": null, "min_experience_years": 3, "salary_lpa_max": 11}}
+{"id": "test-0024", "output": {"role_category": "finance_hr", "work_mode": "remote", "company": "Nova Labs", "location": null, "min_experience_years": 7, "salary_lpa_max": 17}}
+{"id": "test-0025", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "Swift Cloud", "location": null, "min_experience_years": 1, "salary_lpa_max": 9.5}}
+{"id": "test-0026", "output": {"role_category": "software_engineering", "work_mode": null, "company": "Nimbus Labs", "location": "Vadodara", "min_experience_years": 0, "salary_lpa_max": 10}}
+{"id": "test-0027", "output": {"role_category": "marketing", "work_mode": "remote", "company": "Swift Networks", "location": "Bangalore", "min_experience_years": null, "salary_lpa_max": 5.5}}
+{"id": "test-0028", "output": {"role_category": "finance_hr", "work_mode": "onsite", "company": "Nova Labs", "location": "Chandigarh", "min_experience_years": 3, "salary_lpa_max": 8}}
+{"id": "test-0029", "output": {"role_category": "design", "work_mode": "hybrid", "company": null, "location": null, "min_experience_years": 2.5, "salary_lpa_max": 7}}
+{"id": "test-0030", "output": {"role_category": "finance_hr", "work_mode": "remote", "company": "Nova Solutions", "location": null, "min_experience_years": 5, "salary_lpa_max": 20}}
+{"id": "test-0031", "output": {"role_category": "product", "work_mode": "hybrid", "company": "Orbit Softworks", "location": "Noida", "min_experience_years": 4, "salary_lpa_max": 15}}
+{"id": "test-0032", "output": {"role_category": "data_ai", "work_mode": "remote", "company": "Swift Finserv", "location": null, "min_experience_years": 6, "salary_lpa_max": 19}}
+{"id": "test-0033", "output": {"role_category": "product", "work_mode": "remote", "company": null, "location": null, "min_experience_years": 6, "salary_lpa_max": 22}}
+{"id": "test-0034", "output": {"role_category": "marketing", "work_mode": "onsite", "company": "Vega Systems", "location": "Kochi", "min_experience_years": null, "salary_lpa_max": 9.5}}
+{"id": "test-0035", "output": {"role_category": "product", "work_mode": "hybrid", "company": "Kiran Commerce", "location": "Surat", "min_experience_years": null, "salary_lpa_max": 9}}
+{"id": "test-0036", "output": {"role_category": "marketing", "work_mode": "onsite", "company": null, "location": "Gurgaon", "min_experience_years": 0, "salary_lpa_max": 4.5}}
+{"id": "test-0037", "output": {"role_category": "operations", "work_mode": "hybrid", "company": null, "location": "Delhi", "min_experience_years": 2, "salary_lpa_max": 6}}
+{"id": "test-0038", "output": {"role_category": "sales", "work_mode": null, "company": "Mitra Analytics", "location": "Pune", "min_experience_years": 4, "salary_lpa_max": null}}
+{"id": "test-0039", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "Lotus Digital", "location": null, "min_experience_years": 0, "salary_lpa_max": null}}
+{"id": "test-0040", "output": {"role_category": "marketing", "work_mode": "hybrid", "company": "Mitra Digital", "location": "Hyderabad", "min_experience_years": 0, "salary_lpa_max": 5.5}}
+{"id": "test-0041", "output": {"role_category": "operations", "work_mode": "remote", "company": "Dhruv Finserv", "location": "Coimbatore", "min_experience_years": 2, "salary_lpa_max": null}}
+{"id": "test-0042", "output": {"role_category": "sales", "work_mode": "remote", "company": "Aarav Digital", "location": "Indore", "min_experience_years": 3, "salary_lpa_max": 12.5}}
+{"id": "test-0043", "output": {"role_category": "data_ai", "work_mode": "onsite", "company": "Trident Networks", "location": "Bhubaneswar", "min_experience_years": 6, "salary_lpa_max": 21.5}}
+{"id": "test-0044", "output": {"role_category": "sales", "work_mode": "hybrid", "company": "Rudra Analytics", "location": "Nagpur", "min_experience_years": 1.5, "salary_lpa_max": 12}}
+{"id": "test-0045", "output": {"role_category": "marketing", "work_mode": "remote", "company": "Trident Ventures", "location": null, "min_experience_years": 0, "salary_lpa_max": 5.5}}
+{"id": "test-0046", "output": {"role_category": "operations", "work_mode": "hybrid", "company": "Quantum Softworks", "location": "Ahmedabad", "min_experience_years": 5, "salary_lpa_max": 17}}
+{"id": "test-0047", "output": {"role_category": "marketing", "work_mode": "hybrid", "company": "Kaveri Softworks", "location": "Pune", "min_experience_years": null, "salary_lpa_max": 11}}
+{"id": "test-0048", "output": {"role_category": "software_engineering", "work_mode": "remote", "company": "Vayu Technologies", "location": null, "min_experience_years": 2, "salary_lpa_max": 9.5}}
+{"id": "test-0049", "output": {"role_category": "design", "work_mode": "onsite", "company": "Arjun Solutions", "location": "Noida", "min_experience_years": null, "salary_lpa_max": 7}}
+{"id": "test-0050", "output": {"role_category": "operations", "work_mode": "onsite", "company": "Rudra Health", "location": "Gurugram", "min_experience_years": 2, "salary_lpa_max": 8.5}}
+{"id": "test-0051", "output": {"role_category": "sales", "work_mode": "onsite", "company": "Nova Labs", "location": "Bengaluru", "min_experience_years": 0.5, "salary_lpa_max": 4}}
+{"id": "test-0052", "output": {"role_category": "marketing", "work_mode": null, "company": "Indus Cloud", "location": "Vadodara", "min_experience_years": 2, "salary_lpa_max": 8.5}}
+{"id": "test-0053", "output": {"role_category": "finance_hr", "work_mode": "onsite", "company": "Lotus Digital", "location": "Chandigarh", "min_experience_years": 4, "salary_lpa_max": 16.5}}
+{"id": "test-0054", "output": {"role_category": "finance_hr", "work_mode": "remote", "company": "Orbit Networks", "location": null, "min_experience_years": 2, "salary_lpa_max": 7}}
+{"id": "test-0055", "output": {"role_category": "product", "work_mode": "remote", "company": "Mitra Labs", "location": null, "min_experience_years": 2, "salary_lpa_max": 9}}
+{"id": "test-0056", "output": {"role_category": "design", "work_mode": "remote", "company": "Nova Technologies", "location": "Chennai", "min_experience_years": 5, "salary_lpa_max": 12.5}}
+{"id": "test-0057", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "Rudra Softworks", "location": "Surat", "min_experience_years": 2, "salary_lpa_max": 9}}
+{"id": "test-0058", "output": {"role_category": "product", "work_mode": "onsite", "company": "Swift Softworks", "location": "Chennai", "min_experience_years": 0, "salary_lpa_max": 8}}
+{"id": "test-0059", "output": {"role_category": "design", "work_mode": "remote", "company": "Falcon Health", "location": null, "min_experience_years": 1, "salary_lpa_max": 6.5}}
+{"id": "test-0060", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": "Rudra Cloud", "location": "Kochi", "min_experience_years": 6, "salary_lpa_max": 17.5}}
+{"id": "test-0061", "output": {"role_category": "finance_hr", "work_mode": "onsite", "company": "Mitra Solutions", "location": "Chennai", "min_experience_years": 1, "salary_lpa_max": 9}}
+{"id": "test-0062", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "Amber Digital", "location": "Noida", "min_experience_years": 1.5, "salary_lpa_max": 4.5}}
+{"id": "test-0063", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": "Cobalt Logistics", "location": "Coimbatore", "min_experience_years": 6, "salary_lpa_max": 17}}
+{"id": "test-0064", "output": {"role_category": "design", "work_mode": "remote", "company": "Vega Logistics", "location": "Pune", "min_experience_years": 1, "salary_lpa_max": 4.5}}
+{"id": "test-0065", "output": {"role_category": "marketing", "work_mode": "remote", "company": "Ekta Solutions", "location": "Delhi", "min_experience_years": 1, "salary_lpa_max": 9}}
+{"id": "test-0066", "output": {"role_category": "marketing", "work_mode": "onsite", "company": "Pixel Analytics", "location": "Surat", "min_experience_years": null, "salary_lpa_max": 4.5}}
+{"id": "test-0067", "output": {"role_category": "operations", "work_mode": "hybrid", "company": "Lotus Solutions", "location": "Bengaluru", "min_experience_years": 0, "salary_lpa_max": 6}}
+{"id": "test-0068", "output": {"role_category": "sales", "work_mode": null, "company": "Nova Ventures", "location": "Lucknow", "min_experience_years": 2, "salary_lpa_max": 7}}
+{"id": "test-0069", "output": {"role_category": "marketing", "work_mode": "remote", "company": "Indus Technologies", "location": "Gurgaon", "min_experience_years": 6, "salary_lpa_max": 19}}
+{"id": "test-0070", "output": {"role_category": "marketing", "work_mode": "onsite", "company": "Sahara Cloud", "location": null, "min_experience_years": 5, "salary_lpa_max": null}}
+{"id": "test-0071", "output": {"role_category": "sales", "work_mode": "onsite", "company": "Orbit Logistics", "location": "Hyderabad", "min_experience_years": 4, "salary_lpa_max": 13}}
+{"id": "test-0072", "output": {"role_category": "design", "work_mode": "remote", "company": "Orbit Labs", "location": "Bangalore", "min_experience_years": 4, "salary_lpa_max": 13.5}}
+{"id": "test-0073", "output": {"role_category": "product", "work_mode": "hybrid", "company": "Trident Systems", "location": "Gurgaon", "min_experience_years": null, "salary_lpa_max": 9.5}}
+{"id": "test-0074", "output": {"role_category": "finance_hr", "work_mode": "remote", "company": "Kaveri Commerce", "location": "Surat", "min_experience_years": 4, "salary_lpa_max": 10}}
+{"id": "test-0075", "output": {"role_category": "data_ai", "work_mode": "onsite", "company": "Zenith Networks", "location": "Mumbai", "min_experience_years": null, "salary_lpa_max": 7.5}}
+{"id": "test-0076", "output": {"role_category": "finance_hr", "work_mode": "remote", "company": "Lotus Labs", "location": "Gurgaon", "min_experience_years": 0, "salary_lpa_max": 9}}
+{"id": "test-0077", "output": {"role_category": "product", "work_mode": "hybrid", "company": "Cobalt Solutions", "location": null, "min_experience_years": 5, "salary_lpa_max": 17}}
+{"id": "test-0078", "output": {"role_category": "software_engineering", "work_mode": null, "company": "Pixel Analytics", "location": "Kolkata", "min_experience_years": null, "salary_lpa_max": 12}}
+{"id": "test-0079", "output": {"role_category": "finance_hr", "work_mode": "remote", "company": null, "location": "Gurugram", "min_experience_years": 5, "salary_lpa_max": 16}}
+{"id": "test-0080", "output": {"role_category": "finance_hr", "work_mode": "onsite", "company": "Kaveri Systems", "location": "Nagpur", "min_experience_years": 0, "salary_lpa_max": 7}}
+{"id": "test-0081", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "Meghna Cloud", "location": "Ahmedabad", "min_experience_years": 2, "salary_lpa_max": 13}}
+{"id": "test-0082", "output": {"role_category": "finance_hr", "work_mode": "remote", "company": "Arjun Cloud", "location": null, "min_experience_years": 5, "salary_lpa_max": 14}}
+{"id": "test-0083", "output": {"role_category": "design", "work_mode": "remote", "company": "Falcon Logistics", "location": null, "min_experience_years": 1, "salary_lpa_max": 10}}
+{"id": "test-0084", "output": {"role_category": "design", "work_mode": "onsite", "company": "Dhruv Finserv", "location": "Gurgaon", "min_experience_years": null, "salary_lpa_max": 9.5}}
+{"id": "test-0085", "output": {"role_category": "marketing", "work_mode": null, "company": "Nova Logistics", "location": "Surat", "min_experience_years": null, "salary_lpa_max": 5}}
+{"id": "test-0086", "output": {"role_category": "product", "work_mode": "onsite", "company": "Nova Labs", "location": "Delhi", "min_experience_years": 0, "salary_lpa_max": 9}}
+{"id": "test-0087", "output": {"role_category": "finance_hr", "work_mode": "remote", "company": "Meghna Logistics", "location": null, "min_experience_years": 5, "salary_lpa_max": 17}}
+{"id": "test-0088", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "Nimbus Ventures", "location": "Kochi", "min_experience_years": 10, "salary_lpa_max": null}}
+{"id": "test-0089", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "Bharat Solutions", "location": "Bangalore", "min_experience_years": 4, "salary_lpa_max": 10}}
+{"id": "test-0090", "output": {"role_category": "marketing", "work_mode": "onsite", "company": "Kiran Technologies", "location": "Jaipur", "min_experience_years": 2.5, "salary_lpa_max": 14}}
+{"id": "test-0091", "output": {"role_category": "data_ai", "work_mode": null, "company": "Sahara Technologies", "location": "Ahmedabad", "min_experience_years": 10, "salary_lpa_max": 33.5}}
+{"id": "test-0092", "output": {"role_category": "data_ai", "work_mode": "remote", "company": "Ekta Softworks", "location": null, "min_experience_years": 0, "salary_lpa_max": 10}}
+{"id": "test-0093", "output": {"role_category": "product", "work_mode": "hybrid", "company": "Kaveri Systems", "location": "Pune", "min_experience_years": 0.5, "salary_lpa_max": 6.5}}
+{"id": "test-0094", "output": {"role_category": "software_engineering", "work_mode": "onsite", "company": "Kaveri Technologies", "location": "Kolkata", "min_experience_years": 5, "salary_lpa_max": 23}}
+{"id": "test-0095", "output": {"role_category": "product", "work_mode": "hybrid", "company": "Sarthi Softworks", "location": "Vadodara", "min_experience_years": 0, "salary_lpa_max": 10}}
+{"id": "test-0096", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": "Quantum Labs", "location": "Kochi", "min_experience_years": 1.5, "salary_lpa_max": null}}
+{"id": "test-0097", "output": {"role_category": "product", "work_mode": "remote", "company": "Dhruv Analytics", "location": "Surat", "min_experience_years": 6, "salary_lpa_max": 22}}
+{"id": "test-0098", "output": {"role_category": "sales", "work_mode": null, "company": "Meghna Networks", "location": "Bangalore", "min_experience_years": 3, "salary_lpa_max": 15}}
+{"id": "test-0099", "output": {"role_category": "finance_hr", "work_mode": "onsite", "company": "Kaveri Retail", "location": "Indore", "min_experience_years": 10, "salary_lpa_max": 30.5}}
+{"id": "test-0100", "output": {"role_category": "product", "work_mode": "remote", "company": "Ganga Mobility", "location": "Gurgaon", "min_experience_years": 0, "salary_lpa_max": 12.5}}
+{"id": "test-0101", "output": {"role_category": "operations", "work_mode": "hybrid", "company": "Cobalt Softworks", "location": "Mumbai", "min_experience_years": 3, "salary_lpa_max": 9}}
+{"id": "test-0102", "output": {"role_category": "product", "work_mode": "hybrid", "company": null, "location": "Mumbai", "min_experience_years": 2, "salary_lpa_max": null}}
+{"id": "test-0103", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "Amber Mobility", "location": "Pune", "min_experience_years": 5, "salary_lpa_max": 19}}
+{"id": "test-0104", "output": {"role_category": "operations", "work_mode": null, "company": null, "location": "Coimbatore", "min_experience_years": 5, "salary_lpa_max": null}}
+{"id": "test-0105", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": "Bharat Networks", "location": "Vadodara", "min_experience_years": 5, "salary_lpa_max": 16}}
+{"id": "test-0106", "output": {"role_category": "data_ai", "work_mode": "onsite", "company": "Meghna Digital", "location": "Bengaluru", "min_experience_years": 4, "salary_lpa_max": 18}}
+{"id": "test-0107", "output": {"role_category": "software_engineering", "work_mode": "remote", "company": "Vega Cloud", "location": null, "min_experience_years": 4, "salary_lpa_max": 21}}
+{"id": "test-0108", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": "Nova Softworks", "location": "Kochi", "min_experience_years": 2, "salary_lpa_max": 16}}
+{"id": "test-0109", "output": {"role_category": "marketing", "work_mode": "onsite", "company": "Trident Mobility", "location": "Vadodara", "min_experience_years": 0, "salary_lpa_max": 3}}
+{"id": "test-0110", "output": {"role_category": "operations", "work_mode": "remote", "company": "Orbit Mobility", "location": null, "min_experience_years": 3, "salary_lpa_max": 10}}
+{"id": "test-0111", "output": {"role_category": "software_engineering", "work_mode": "remote", "company": null, "location": null, "min_experience_years": 1, "salary_lpa_max": null}}
+{"id": "test-0112", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "Prism Labs", "location": "Noida", "min_experience_years": 4, "salary_lpa_max": 10}}
+{"id": "test-0113", "output": {"role_category": "software_engineering", "work_mode": "remote", "company": "Vayu Finserv", "location": "Hyderabad", "min_experience_years": null, "salary_lpa_max": 9}}
+{"id": "test-0114", "output": {"role_category": "design", "work_mode": "onsite", "company": "Falcon Systems", "location": "Ahmedabad", "min_experience_years": 0, "salary_lpa_max": null}}
+{"id": "test-0115", "output": {"role_category": "design", "work_mode": null, "company": "Aarav Ventures", "location": "Chennai", "min_experience_years": 3, "salary_lpa_max": 8}}
+{"id": "test-0116", "output": {"role_category": "finance_hr", "work_mode": "remote", "company": "Prism Labs", "location": null, "min_experience_years": 2, "salary_lpa_max": 6}}
+{"id": "test-0117", "output": {"role_category": "sales", "work_mode": "onsite", "company": "Cobalt Analytics", "location": "Nagpur", "min_experience_years": 4, "salary_lpa_max": 11}}
+{"id": "test-0118", "output": {"role_category": "sales", "work_mode": "onsite", "company": "Rudra Analytics", "location": "Lucknow", "min_experience_years": 1.5, "salary_lpa_max": 9}}
+{"id": "test-0119", "output": {"role_category": "sales", "work_mode": "hybrid", "company": "Lotus Softworks", "location": "Nagpur", "min_experience_years": 3, "salary_lpa_max": 15}}
+{"id": "test-0120", "output": {"role_category": "product", "work_mode": null, "company": "Trident Commerce", "location": "Kochi", "min_experience_years": 2, "salary_lpa_max": 14}}
+{"id": "test-0121", "output": {"role_category": "finance_hr", "work_mode": "onsite", "company": "Prism Technologies", "location": "Bhubaneswar", "min_experience_years": 2, "salary_lpa_max": 12.5}}
+{"id": "test-0122", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": "Sahara Mobility", "location": "Vadodara", "min_experience_years": null, "salary_lpa_max": null}}
+{"id": "test-0123", "output": {"role_category": "finance_hr", "work_mode": "onsite", "company": "Trident Cloud", "location": "Gurugram", "min_experience_years": 1.5, "salary_lpa_max": null}}
+{"id": "test-0124", "output": {"role_category": "sales", "work_mode": "remote", "company": "Aarav Finserv", "location": null, "min_experience_years": null, "salary_lpa_max": 8.5}}
+{"id": "test-0125", "output": {"role_category": "marketing", "work_mode": "onsite", "company": "Vayu Retail", "location": "Pune", "min_experience_years": 0, "salary_lpa_max": 10}}
+{"id": "test-0126", "output": {"role_category": "product", "work_mode": "onsite", "company": "Lotus Mobility", "location": "Chandigarh", "min_experience_years": 4, "salary_lpa_max": 17}}
+{"id": "test-0127", "output": {"role_category": "marketing", "work_mode": "hybrid", "company": "Ganga Commerce", "location": null, "min_experience_years": 2.5, "salary_lpa_max": 11.5}}
+{"id": "test-0128", "output": {"role_category": "marketing", "work_mode": null, "company": "Pixel Labs", "location": "Kolkata", "min_experience_years": 3, "salary_lpa_max": 8}}
+{"id": "test-0129", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "Prism Health", "location": "Coimbatore", "min_experience_years": 0, "salary_lpa_max": 13.5}}
+{"id": "test-0130", "output": {"role_category": "software_engineering", "work_mode": "remote", "company": "Rudra Commerce", "location": "Jaipur", "min_experience_years": 0, "salary_lpa_max": 13}}
+{"id": "test-0131", "output": {"role_category": "sales", "work_mode": "remote", "company": "Nimbus Cloud", "location": "Delhi", "min_experience_years": 0.5, "salary_lpa_max": 8}}
+{"id": "test-0132", "output": {"role_category": "operations", "work_mode": "remote", "company": "Zenith Systems", "location": "Nagpur", "min_experience_years": 1, "salary_lpa_max": 6.5}}
+{"id": "test-0133", "output": {"role_category": "marketing", "work_mode": "remote", "company": null, "location": null, "min_experience_years": 5, "salary_lpa_max": 15}}
+{"id": "test-0134", "output": {"role_category": "product", "work_mode": "onsite", "company": "Rudra Commerce", "location": "Bengaluru", "min_experience_years": 2, "salary_lpa_max": 15}}
+{"id": "test-0135", "output": {"role_category": "operations", "work_mode": "hybrid", "company": "Dhruv Health", "location": "Lucknow", "min_experience_years": 5, "salary_lpa_max": null}}
+{"id": "test-0136", "output": {"role_category": "marketing", "work_mode": null, "company": "Vega Networks", "location": "Surat", "min_experience_years": null, "salary_lpa_max": 3}}
+{"id": "test-0137", "output": {"role_category": "finance_hr", "work_mode": "remote", "company": "Mitra Systems", "location": null, "min_experience_years": 4, "salary_lpa_max": 14}}
+{"id": "test-0138", "output": {"role_category": "marketing", "work_mode": "remote", "company": "Sarthi Analytics", "location": null, "min_experience_years": 4, "salary_lpa_max": 14}}
+{"id": "test-0139", "output": {"role_category": "marketing", "work_mode": "hybrid", "company": "Bharat Networks", "location": "Chennai", "min_experience_years": null, "salary_lpa_max": 5.5}}
+{"id": "test-0140", "output": {"role_category": "marketing", "work_mode": null, "company": "Quantum Mobility", "location": null, "min_experience_years": null, "salary_lpa_max": 8}}
+{"id": "test-0141", "output": {"role_category": "software_engineering", "work_mode": "onsite", "company": "Rudra Commerce", "location": "Vadodara", "min_experience_years": 1.5, "salary_lpa_max": null}}
+{"id": "test-0142", "output": {"role_category": "sales", "work_mode": "remote", "company": "Meghna Systems", "location": null, "min_experience_years": 1, "salary_lpa_max": 5}}
+{"id": "test-0143", "output": {"role_category": "sales", "work_mode": "hybrid", "company": "Amber Ventures", "location": "Nagpur", "min_experience_years": 2, "salary_lpa_max": 10}}
+{"id": "test-0144", "output": {"role_category": "data_ai", "work_mode": "remote", "company": "Tarang Analytics", "location": "Bengaluru", "min_experience_years": 3, "salary_lpa_max": 13}}
+{"id": "test-0145", "output": {"role_category": "sales", "work_mode": "onsite", "company": "Meghna Mobility", "location": "Surat", "min_experience_years": 1, "salary_lpa_max": null}}
+{"id": "test-0146", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "Aarav Commerce", "location": null, "min_experience_years": null, "salary_lpa_max": 5}}
+{"id": "test-0147", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": "Aarav Analytics", "location": "Chandigarh", "min_experience_years": 3, "salary_lpa_max": 11.5}}
+{"id": "test-0148", "output": {"role_category": "design", "work_mode": null, "company": "Swift Mobility", "location": "Gurgaon", "min_experience_years": 2, "salary_lpa_max": null}}
+{"id": "test-0149", "output": {"role_category": "marketing", "work_mode": null, "company": "Mitra Mobility", "location": "Delhi", "min_experience_years": 3, "salary_lpa_max": 13.5}}
+{"id": "test-0150", "output": {"role_category": "software_engineering", "work_mode": "remote", "company": "Quantum Logistics", "location": null, "min_experience_years": 7, "salary_lpa_max": 25}}
+{"id": "test-0151", "output": {"role_category": "data_ai", "work_mode": null, "company": "Aarav Ventures", "location": "Mumbai", "min_experience_years": null, "salary_lpa_max": 10}}
+{"id": "test-0152", "output": {"role_category": "marketing", "work_mode": "hybrid", "company": "Kiran Labs", "location": "Hyderabad", "min_experience_years": 0.5, "salary_lpa_max": 2.5}}
+{"id": "test-0153", "output": {"role_category": "sales", "work_mode": null, "company": "Zenith Analytics", "location": "Chandigarh", "min_experience_years": null, "salary_lpa_max": 5}}
+{"id": "test-0154", "output": {"role_category": "marketing", "work_mode": "remote", "company": null, "location": "Lucknow", "min_experience_years": 4, "salary_lpa_max": 11.5}}
+{"id": "test-0155", "output": {"role_category": "operations", "work_mode": "onsite", "company": "Indus Technologies", "location": "Kolkata", "min_experience_years": 10, "salary_lpa_max": 24}}
+{"id": "test-0156", "output": {"role_category": "design", "work_mode": "hybrid", "company": "Quantum Solutions", "location": "Bangalore", "min_experience_years": 2, "salary_lpa_max": 13}}
+{"id": "test-0157", "output": {"role_category": "product", "work_mode": "hybrid", "company": "Pixel Networks", "location": "Mumbai", "min_experience_years": 2, "salary_lpa_max": null}}
+{"id": "test-0158", "output": {"role_category": "sales", "work_mode": "remote", "company": "Dhruv Finserv", "location": null, "min_experience_years": null, "salary_lpa_max": 3.5}}
+{"id": "test-0159", "output": {"role_category": "data_ai", "work_mode": "onsite", "company": "Rudra Networks", "location": "Ahmedabad", "min_experience_years": 2, "salary_lpa_max": 11}}
+{"id": "test-0160", "output": {"role_category": "product", "work_mode": "onsite", "company": "Sahara Ventures", "location": "Indore", "min_experience_years": 8, "salary_lpa_max": 26}}
+{"id": "test-0161", "output": {"role_category": "design", "work_mode": null, "company": null, "location": "Delhi", "min_experience_years": null, "salary_lpa_max": 6}}
+{"id": "test-0162", "output": {"role_category": "data_ai", "work_mode": "remote", "company": "Kiran Finserv", "location": null, "min_experience_years": 5, "salary_lpa_max": 17.5}}
+{"id": "test-0163", "output": {"role_category": "sales", "work_mode": null, "company": "Trident Health", "location": "Bengaluru", "min_experience_years": 3, "salary_lpa_max": 13}}
+{"id": "test-0164", "output": {"role_category": "product", "work_mode": "onsite", "company": "Rudra Networks", "location": "Hyderabad", "min_experience_years": 10, "salary_lpa_max": 32}}
+{"id": "test-0165", "output": {"role_category": "operations", "work_mode": "remote", "company": "Swift Cloud", "location": null, "min_experience_years": 0, "salary_lpa_max": 5.5}}
+{"id": "test-0166", "output": {"role_category": "marketing", "work_mode": "hybrid", "company": "Ekta Technologies", "location": "Kochi", "min_experience_years": 3, "salary_lpa_max": 9.5}}
+{"id": "test-0167", "output": {"role_category": "operations", "work_mode": "onsite", "company": "Dhruv Commerce", "location": "Delhi", "min_experience_years": null, "salary_lpa_max": 7}}
+{"id": "test-0168", "output": {"role_category": "design", "work_mode": "hybrid", "company": "Aarav Commerce", "location": "Chennai", "min_experience_years": 7, "salary_lpa_max": 18}}
+{"id": "test-0169", "output": {"role_category": "software_engineering", "work_mode": "onsite", "company": null, "location": "Pune", "min_experience_years": 4, "salary_lpa_max": 14.5}}
+{"id": "test-0170", "output": {"role_category": "marketing", "work_mode": "onsite", "company": "Arjun Digital", "location": "Indore", "min_experience_years": 7, "salary_lpa_max": 22}}
+{"id": "test-0171", "output": {"role_category": "operations", "work_mode": "remote", "company": "Rudra Labs", "location": "Nagpur", "min_experience_years": null, "salary_lpa_max": 11}}
+{"id": "test-0172", "output": {"role_category": "design", "work_mode": "hybrid", "company": "Sarthi Labs", "location": "Mumbai", "min_experience_years": 3, "salary_lpa_max": 11.5}}
+{"id": "test-0173", "output": {"role_category": "operations", "work_mode": null, "company": "Sahara Softworks", "location": "Nagpur", "min_experience_years": 6, "salary_lpa_max": 20.5}}
+{"id": "test-0174", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": null, "location": "Mumbai", "min_experience_years": 2, "salary_lpa_max": 12.5}}
+{"id": "test-0175", "output": {"role_category": "finance_hr", "work_mode": "onsite", "company": "Vega Logistics", "location": "Mumbai", "min_experience_years": 3, "salary_lpa_max": 8}}
+{"id": "test-0176", "output": {"role_category": "finance_hr", "work_mode": null, "company": "Trident Solutions", "location": "Delhi", "min_experience_years": null, "salary_lpa_max": 4}}
+{"id": "test-0177", "output": {"role_category": "finance_hr", "work_mode": "remote", "company": "Mitra Networks", "location": null, "min_experience_years": 8, "salary_lpa_max": 23.5}}
+{"id": "test-0178", "output": {"role_category": "sales", "work_mode": "onsite", "company": "Vega Labs", "location": "Delhi", "min_experience_years": null, "salary_lpa_max": null}}
+{"id": "test-0179", "output": {"role_category": "operations", "work_mode": "onsite", "company": "Sarthi Analytics", "location": "Surat", "min_experience_years": 3, "salary_lpa_max": 15}}
+{"id": "test-0180", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "Nova Mobility", "location": "Kochi", "min_experience_years": 0, "salary_lpa_max": 4.5}}
+{"id": "test-0181", "output": {"role_category": "design", "work_mode": "hybrid", "company": "Orbit Finserv", "location": "Noida", "min_experience_years": 1, "salary_lpa_max": null}}
+{"id": "test-0182", "output": {"role_category": "operations", "work_mode": "remote", "company": "Swift Finserv", "location": "Chennai", "min_experience_years": 3, "salary_lpa_max": 11}}
+{"id": "test-0183", "output": {"role_category": "design", "work_mode": "remote", "company": "Amber Networks", "location": null, "min_experience_years": 3, "salary_lpa_max": 12}}
+{"id": "test-0184", "output": {"role_category": "operations", "work_mode": "hybrid", "company": null, "location": "Kolkata", "min_experience_years": 5, "salary_lpa_max": 12}}
+{"id": "test-0185", "output": {"role_category": "finance_hr", "work_mode": "remote", "company": "Mitra Retail", "location": null, "min_experience_years": 4, "salary_lpa_max": 11}}
+{"id": "test-0186", "output": {"role_category": "product", "work_mode": "hybrid", "company": null, "location": "Ahmedabad", "min_experience_years": 6, "salary_lpa_max": null}}
+{"id": "test-0187", "output": {"role_category": "design", "work_mode": "onsite", "company": "Swift Retail", "location": "Gurugram", "min_experience_years": null, "salary_lpa_max": 7.5}}
+{"id": "test-0188", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "Nova Solutions", "location": "Lucknow", "min_experience_years": 2.5, "salary_lpa_max": 11}}
+{"id": "test-0189", "output": {"role_category": "finance_hr", "work_mode": "remote", "company": "Ekta Labs", "location": "Ahmedabad", "min_experience_years": 8, "salary_lpa_max": 21}}
+{"id": "test-0190", "output": {"role_category": "operations", "work_mode": "remote", "company": "Orbit Finserv", "location": "Mumbai", "min_experience_years": 3, "salary_lpa_max": 11}}
+{"id": "test-0191", "output": {"role_category": "marketing", "work_mode": "hybrid", "company": "Kaveri Retail", "location": "Bengaluru", "min_experience_years": 1, "salary_lpa_max": 3.5}}
+{"id": "test-0192", "output": {"role_category": "data_ai", "work_mode": null, "company": "Falcon Digital", "location": "Bhubaneswar", "min_experience_years": 4, "salary_lpa_max": 13.5}}
+{"id": "test-0193", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "Nova Analytics", "location": "Gurgaon", "min_experience_years": 1, "salary_lpa_max": 5.5}}
+{"id": "test-0194", "output": {"role_category": "design", "work_mode": "remote", "company": "Kiran Networks", "location": "Ahmedabad", "min_experience_years": 4, "salary_lpa_max": 11}}
+{"id": "test-0195", "output": {"role_category": "operations", "work_mode": null, "company": "Dhruv Mobility", "location": "Pune", "min_experience_years": 0, "salary_lpa_max": null}}
+{"id": "test-0196", "output": {"role_category": "product", "work_mode": "onsite", "company": "Dhruv Commerce", "location": "Pune", "min_experience_years": 1, "salary_lpa_max": 6.5}}
+{"id": "test-0197", "output": {"role_category": "marketing", "work_mode": "remote", "company": null, "location": "Chandigarh", "min_experience_years": 5, "salary_lpa_max": null}}
+{"id": "test-0198", "output": {"role_category": "product", "work_mode": "hybrid", "company": null, "location": "Hyderabad", "min_experience_years": 0.5, "salary_lpa_max": null}}
+{"id": "test-0199", "output": {"role_category": "operations", "work_mode": "hybrid", "company": "Falcon Systems", "location": "Bangalore", "min_experience_years": 1, "salary_lpa_max": 6}}
+{"id": "test-0200", "output": {"role_category": "operations", "work_mode": "hybrid", "company": "Orbit Cloud", "location": "Delhi", "min_experience_years": 1, "salary_lpa_max": 8}}

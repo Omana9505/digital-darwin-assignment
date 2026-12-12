@@ -1,0 +1,661 @@
+id,input,output,label_correct (yes/no),notes
+train-1158,"Prism Technologies ko ek iOS Developer chahiye. You will write clean, tested code and review pull requests. Hindi aur English dono mein communication zaroori hai. Team size: 12 people. Notice period: up to 45 days. Skills: Git, Java, Node.js. The interview has 4 rounds. Weekends off and 24 paid leaves per year. Perks: health insurance, learning budget and flexible timings. The company was founded in 2020. About us: we build products used by lakhs of customers across India. Good to have: SQL, React. Why join us: fast growth, a friendly team and ownership of your work. Hybrid model hai, hafte mein 2-3 din office aana hoga. We have 5 open positions. Flexible timings, 5 days a week. Location: Noida. Package 8.5 se 12.5 lakh per annum (LPA) tak. Key kaam: deploy features with the team, review pull requests. Referral bonus of ₹5,000 for every successful hire. Freshers bhi apply kar sakte hain. Interested ho to apna CV bhejein.","{""role_category"": ""software_engineering"", ""work_mode"": ""hybrid"", ""company"": ""Prism Technologies"", ""location"": ""Noida"", ""min_experience_years"": 0, ""salary_lpa_max"": 12.5}",yes,All 6 fields checked against the post; correct; salary range -> max; fresher -> 0
+train-0329,"Kiran Retail is hiring a HR Business Partner. Good to have: Tally, payroll software. Weekends off and 24 paid leaves per year. Why join us: fast growth, a friendly team and ownership of your work. At least 6 months of experience in Tally. The interview has 4 rounds. We have 5 open positions. Good communication skills in English and Hindi are a plus. Skills: Excel, recruitment, financial modelling. CTC up to 6 LPA. Flexible timings, 5 days a week. Responsibilities include prepare financial reports. This is a hybrid role. Notice period: up to 45 days. The company was founded in 2014. Referral bonus of ₹5,000 for every successful hire. Team size: 38 people. You will handle statutory filings and manage the hiring process. Perks: health insurance, learning budget and flexible timings. About us: we build products used by lakhs of customers across India. Location: Coimbatore. Interested candidates can apply with an updated CV.","{""role_category"": ""finance_hr"", ""work_mode"": ""hybrid"", ""company"": ""Kiran Retail"", ""location"": ""Coimbatore"", ""min_experience_years"": 0.5, ""salary_lpa_max"": 6}",yes,All 6 fields checked against the post; correct; months converted to years
+train-1311,"Company: Aarav Cloud
+Role: Visual Designer
+We follow a hybrid work model.
+Referral bonus of ₹10,000 for every successful hire.
+Why join us: fast growth, a friendly team and ownership of your work.
+Weekends off and 24 paid leaves per year.
+Notice period: up to 45 days.
+You will work closely with developers and run usability tests.
+The company was founded in 2016.
+Location: Gurgaon.
+Good to have: Illustrator, Figma.
+Good communication skills in English and Hindi are a plus.
+Flexible timings, 5 days a week.
+We have 5 open positions.
+Team size: 10 people.
+At least 4 years of experience in Illustrator.
+About us: we build products used by lakhs of customers across India.
+The interview has 4 rounds.
+Responsibilities include run usability tests.
+Salary will be discussed during the interview.
+Skills: prototyping, Adobe XD, Photoshop.
+Apply now and our team will get back to you.","{""role_category"": ""design"", ""work_mode"": ""hybrid"", ""company"": ""Aarav Cloud"", ""location"": ""Gurgaon"", ""min_experience_years"": 4, ""salary_lpa_max"": null}",yes,All 6 fields checked against the post; correct; salary not stated -> null
+train-0687,"A growing travel-tech startup is hiring a HR Business Partner. The company was founded in 2022. About us: we build products used by lakhs of customers across India. Skills: financial modelling, GST, Excel. 4-6 years of experience. Why join us: fast growth, a friendly team and ownership of your work. We offer 13 LPA for the right candidate. Team size: 39 people. Responsibilities include manage the hiring process. Weekends off and 24 paid leaves per year. Good communication skills in English and Hindi are a plus. Perks: health insurance, learning budget and flexible timings. You will handle statutory filings and manage the hiring process. Good to have: payroll software, Excel. We have 2 open positions. The interview has 3 rounds. Referral bonus of ₹20,000 for every successful hire. This is a fully remote role. Notice period: up to 15 days. Flexible timings, 5 days a week. Interested candidates can apply with an updated CV.","{""role_category"": ""finance_hr"", ""work_mode"": ""remote"", ""company"": null, ""location"": null, ""min_experience_years"": 4, ""salary_lpa_max"": 13}",yes,All 6 fields checked against the post; correct; no company name in post -> null; no city in post -> null; experience range -> minimum
+train-0458,"Quantum Ventures is hiring a Brand Manager. Good communication skills in English and Hindi are a plus. This is a work-from-office role. Why join us: fast growth, a friendly team and ownership of your work. At least 1 year of experience in Google Ads. Good to have: Google Ads, email marketing. Referral bonus of ₹5,000 for every successful hire. Responsibilities include create engaging content. Working days: 5 days a week. Weekends off and 24 paid leaves per year. The company was founded in 2016. The interview has 3 rounds. Package: 6 to 9 lakh per annum. The office is in Bangalore. Team size: 35 people. Notice period: up to 15 days. You will track campaign ROI and grow organic traffic. We have 5 open positions. Skills: Google Ads, copywriting, Meta Ads. Apply now and our team will get back to you.","{""role_category"": ""marketing"", ""work_mode"": ""onsite"", ""company"": ""Quantum Ventures"", ""location"": ""Bangalore"", ""min_experience_years"": 1, ""salary_lpa_max"": 9}",yes,All 6 fields checked against the post; correct; salary range -> max
+train-1434,"Indus Retail is hiring a HR Recruiter. Flexible timings, 5 days a week. The interview has 4 rounds. Responsibilities include manage the hiring process. This is a fully remote role. Why join us: fast growth, a friendly team and ownership of your work. Salary: ₹8.5-10.5 LPA. Weekends off and 24 paid leaves per year. Good communication skills in English and Hindi are a plus. Skills: financial modelling, compliance, payroll software. About us: we build products used by lakhs of customers across India. Apply now and our team will get back to you.","{""role_category"": ""finance_hr"", ""work_mode"": ""remote"", ""company"": ""Indus Retail"", ""location"": null, ""min_experience_years"": null, ""salary_lpa_max"": 10.5}",yes,All 6 fields checked against the post; correct; no city in post -> null; salary range -> max; experience not stated -> null
+train-0878,"We at Falcon Technologies are looking for a Senior Customer Support Lead. You will keep daily operations running smoothly and coordinate with vendors. We have 5 open positions. Good to have: MIS reporting, ERP. Perks: health insurance, learning budget and flexible timings. Weekends off and 24 paid leaves per year. The interview has 4 rounds. Flexible timings, 5 days a week. Why join us: fast growth, a friendly team and ownership of your work. Notice period: up to 60 days. Good communication skills in English and Hindi are a plus. Team size: 14 people. Skills: SOP creation, ERP, vendor management. About us: we build products used by lakhs of customers across India. 6+ years of experience needed. Work from home is allowed for this role. Referral bonus of ₹10,000 for every successful hire. Salary will be discussed during the interview. Responsibilities include prepare weekly reports. The company was founded in 2012. Our team is based in Gurugram. Interested candidates can apply with an updated CV.","{""role_category"": ""operations"", ""work_mode"": ""remote"", ""company"": ""Falcon Technologies"", ""location"": ""Gurugram"", ""min_experience_years"": 6, ""salary_lpa_max"": null}",yes,All 6 fields checked against the post; correct; salary not stated -> null; work from home -> remote
+train-1320,"We at Vayu Analytics are looking for a Associate Product Manager. About us: we build products used by lakhs of customers across India. Flexible timings, 5 days a week. Good to have: roadmapping, SQL. Notice period: up to 30 days. You will own the product roadmap and work with engineering and design. Salary: ₹13-16 LPA. Why join us: fast growth, a friendly team and ownership of your work. The company was founded in 2015. Weekends off and 24 paid leaves per year. This is a hybrid role. Skills: SQL, Jira, A/B testing. The office is in Hyderabad. Referral bonus of ₹5,000 for every successful hire. The interview has 4 rounds. Perks: health insurance, learning budget and flexible timings. We have 1 open positions. Good communication skills in English and Hindi are a plus. 3+ years of experience needed. Team size: 13 people. Responsibilities include write clear specs. Apply now and our team will get back to you.","{""role_category"": ""product"", ""work_mode"": ""hybrid"", ""company"": ""Vayu Analytics"", ""location"": ""Hyderabad"", ""min_experience_years"": 3, ""salary_lpa_max"": 16}",yes,All 6 fields checked against the post; correct; salary range -> max
+train-1325,"Lotus Systems is hiring a Operations Manager. Minimum 1 year of experience required. Skills: MIS reporting, inventory planning, SOP creation. Budget: Rs. 5-9 LPA depending on experience. Good communication skills in English and Hindi are a plus. Perks: health insurance, learning budget and flexible timings. Why join us: fast growth, a friendly team and ownership of your work. Location: Vadodara. Notice period: up to 60 days. We follow a hybrid work model. About us: we build products used by lakhs of customers across India. Interested candidates can apply with an updated CV.","{""role_category"": ""operations"", ""work_mode"": ""hybrid"", ""company"": ""Lotus Systems"", ""location"": ""Vadodara"", ""min_experience_years"": 1, ""salary_lpa_max"": 9}",yes,All 6 fields checked against the post; correct; salary range -> max
+train-0434,"We at Indus Ventures are looking for a Frontend Developer. Responsibilities include write clean, tested code. Skills: Python, Docker, SQL. The company was founded in 2018. We have 9 open positions. About us: we build products used by lakhs of customers across India. 5+ years of experience needed. The interview has 3 rounds. Work from home is allowed for this role. Team size: 13 people. Referral bonus of ₹20,000 for every successful hire. You will build and maintain scalable services and review pull requests. Our team is based in Indore. Flexible timings, 5 days a week. Good communication skills in English and Hindi are a plus. Weekends off and 24 paid leaves per year. Notice period: up to 45 days. We offer 22 LPA for the right candidate. Apply now and our team will get back to you.","{""role_category"": ""software_engineering"", ""work_mode"": ""remote"", ""company"": ""Indus Ventures"", ""location"": ""Indore"", ""min_experience_years"": 5, ""salary_lpa_max"": 22}",yes,All 6 fields checked against the post; correct; work from home -> remote
+train-1209,"Company: Indus Retail
+Role: NLP Engineer
+The interview has 3 rounds.
+Office se kaam karna hoga, work from office role hai.
+Key kaam: build dashboards and reports, train and evaluate models.
+Good to have: Tableau, TensorFlow.
+Perks: health insurance, learning budget and flexible timings.
+Referral bonus of ₹5,000 for every successful hire.
+Location: Bhubaneswar.
+Kam se kam 1.5 years ka experience chahiye.
+Package 6.5 se 11.5 lakh per annum (LPA) tak.
+You will share insights with business teams and clean and analyse large datasets.
+The company was founded in 2019.
+Notice period: up to 30 days.
+Weekends off and 24 paid leaves per year.
+About us: we build products used by lakhs of customers across India.
+Skills: Python, statistics, PyTorch.
+Why join us: fast growth, a friendly team and ownership of your work.
+Hindi aur English dono mein communication zaroori hai.
+Immediate joiners ko preference milegi.","{""role_category"": ""data_ai"", ""work_mode"": ""onsite"", ""company"": ""Indus Retail"", ""location"": ""Bhubaneswar"", ""min_experience_years"": 1.5, ""salary_lpa_max"": 11.5}",yes,All 6 fields checked against the post; correct; salary range -> max
+train-0353,"Dhruv Labs is hiring a Product Analyst. The office is in Surat. Why join us: fast growth, a friendly team and ownership of your work. We have 5 open positions. Good to have: user research, A/B testing. Responsibilities include write clear specs. Referral bonus of ₹10,000 for every successful hire. The company was founded in 2017. About us: we build products used by lakhs of customers across India. Weekends off and 24 paid leaves per year. You will own the product roadmap and track product metrics. The interview has 2 rounds. We offer 10 LPA for the right candidate. Team size: 35 people. Skills: Jira, stakeholder management, user research. Hybrid setup: 3 days in office, 2 days from home. Notice period: up to 30 days. 2-4 years of experience. Good communication skills in English and Hindi are a plus. Perks: health insurance, learning budget and flexible timings. Flexible timings, 5 days a week. Interested candidates can apply with an updated CV.","{""role_category"": ""product"", ""work_mode"": ""hybrid"", ""company"": ""Dhruv Labs"", ""location"": ""Surat"", ""min_experience_years"": 2, ""salary_lpa_max"": 10}",yes,All 6 fields checked against the post; correct; experience range -> minimum
+train-0324,"Bharat Digital mein Digital Marketing Executive ki vacancy hai. Yeh ek hybrid role hai. Key kaam: grow organic traffic, track campaign ROI. CTC 3 LPA tak hai. Kam se kam 6 months ka experience chahiye. The company was founded in 2018. Notice period: up to 45 days. Good to have: Google Ads, Meta Ads. Referral bonus of ₹10,000 for every successful hire. The interview has 4 rounds. Perks: health insurance, learning budget and flexible timings. Skills: Google Analytics, Google Ads, SEO. Job location Bangalore hai. Interested ho to apna CV bhejein.","{""role_category"": ""marketing"", ""work_mode"": ""hybrid"", ""company"": ""Bharat Digital"", ""location"": ""Bangalore"", ""min_experience_years"": 0.5, ""salary_lpa_max"": 3}",yes,All 6 fields checked against the post; correct; months converted to years
+train-1059,"Company: Falcon Health
+Role: Backend Developer
+The company was founded in 2010.
+Hindi aur English dono mein communication zaroori hai.
+We have 8 open positions.
+Team size: 33 people.
+Skills: Node.js, Python, REST APIs.
+Location: Hyderabad.
+Why join us: fast growth, a friendly team and ownership of your work.
+The interview has 2 rounds.
+You will deploy features with the team and write clean, tested code.
+Key kaam: review pull requests, write clean, tested code.
+Weekends off and 24 paid leaves per year.
+Flexible timings, 5 days a week.
+Yeh ek hybrid role hai.
+Referral bonus of ₹10,000 for every successful hire.
+Perks: health insurance, learning budget and flexible timings.
+Notice period: up to 15 days.
+Package 9 se 12 lakh per annum (LPA) tak.
+Fresher welcome hain.
+About us: we build products used by lakhs of customers across India.
+Good to have: REST APIs, Git.
+Immediate joiners ko preference milegi.","{""role_category"": ""software_engineering"", ""work_mode"": ""hybrid"", ""company"": ""Falcon Health"", ""location"": ""Hyderabad"", ""min_experience_years"": 0, ""salary_lpa_max"": 12}",yes,All 6 fields checked against the post; correct; salary range -> max; fresher -> 0
+train-0381,"We at Nimbus Health are looking for a Android Developer. Why join us: fast growth, a friendly team and ownership of your work. This is a work-from-office role. The interview has 4 rounds. Working days: 5 days a week. Good communication skills in English and Hindi are a plus. Perks: health insurance, learning budget and flexible timings. We have 9 open positions. You will deploy features with the team and write clean, tested code. Location: Nagpur. Referral bonus of ₹5,000 for every successful hire. Requires 1 year of hands-on experience. Package: 2.5 to 7.5 lakh per annum. Team size: 22 people. Interested candidates can apply with an updated CV.","{""role_category"": ""software_engineering"", ""work_mode"": ""onsite"", ""company"": ""Nimbus Health"", ""location"": ""Nagpur"", ""min_experience_years"": 1, ""salary_lpa_max"": 7.5}",yes,All 6 fields checked against the post; correct; salary range -> max
+train-1123,"Company: Trident Mobility
+Role: Graphic Designer
+About us: we build products used by lakhs of customers across India.
+Notice period: up to 30 days.
+Working days: 5 days a week.
+Team size: 37 people.
+Good to have: Photoshop, Adobe XD.
+Salary 6.5-8.5 LPA tak milegi.
+Key kaam: maintain the design system, run usability tests.
+The interview has 2 rounds.
+Why join us: fast growth, a friendly team and ownership of your work.
+Referral bonus of ₹10,000 for every successful hire.
+Kam se kam 6 months ka experience chahiye.
+We have 2 open positions.
+You will run usability tests and create wireframes and mockups.
+The company was founded in 2017.
+Perks: health insurance, learning budget and flexible timings.
+Weekends off and 24 paid leaves per year.
+Location: Nagpur.
+Yeh onsite position hai.
+Interested ho to apna CV bhejein.","{""role_category"": ""design"", ""work_mode"": ""onsite"", ""company"": ""Trident Mobility"", ""location"": ""Nagpur"", ""min_experience_years"": 0.5, ""salary_lpa_max"": 8.5}",yes,All 6 fields checked against the post; correct; salary range -> max; months converted to years
+train-1106,"Orbit Solutions is hiring a Social Media Manager. The company was founded in 2014. Working days: 5 days a week. The interview has 2 rounds. Skills: Meta Ads, email marketing, copywriting. Notice period: up to 15 days. The office is in Coimbatore. Why join us: fast growth, a friendly team and ownership of your work. We offer 13 LPA for the right candidate. Referral bonus of ₹20,000 for every successful hire. 3+ years of experience needed. We have 1 open positions. Apply now and our team will get back to you.","{""role_category"": ""marketing"", ""work_mode"": null, ""company"": ""Orbit Solutions"", ""location"": ""Coimbatore"", ""min_experience_years"": 3, ""salary_lpa_max"": 13}",yes,All 6 fields checked against the post; correct; work mode not stated -> null
+train-0661,"We at Quantum Retail are looking for a NLP Engineer. The company was founded in 2017. About us: we build products used by lakhs of customers across India. Minimum 3 years of experience required. The interview has 2 rounds. We have 1 open positions. Good communication skills in English and Hindi are a plus. Good to have: statistics, Power BI. Package: 10 to 12 lakh per annum. Skills: Tableau, Power BI, SQL. Weekends off and 24 paid leaves per year. Flexible timings, 5 days a week. Work from home is allowed for this role. Why join us: fast growth, a friendly team and ownership of your work. Referral bonus of ₹5,000 for every successful hire. Notice period: up to 45 days. Apply now and our team will get back to you.","{""role_category"": ""data_ai"", ""work_mode"": ""remote"", ""company"": ""Quantum Retail"", ""location"": null, ""min_experience_years"": 3, ""salary_lpa_max"": 12}",yes,All 6 fields checked against the post; correct; no city in post -> null; salary range -> max; work from home -> remote
+train-1096,"Nimbus Networks ko ek Senior Accountant chahiye. Perks: health insurance, learning budget and flexible timings. Working days: 5 days a week. Skills: compliance, financial modelling, Tally. Hindi aur English dono mein communication zaroori hai. 10 se 11 saal ka experience hona chahiye. Key kaam: manage the hiring process, prepare financial reports. We have 1 open positions. About us: we build products used by lakhs of customers across India. The company was founded in 2011. Yeh onsite position hai. Weekends off and 24 paid leaves per year. Why join us: fast growth, a friendly team and ownership of your work. Notice period: up to 30 days. Referral bonus of ₹5,000 for every successful hire. You will prepare financial reports and close monthly books. The interview has 2 rounds. Good to have: financial modelling, GST. Location: Kolkata. Team size: 28 people. Interested ho to apna CV bhejein.","{""role_category"": ""finance_hr"", ""work_mode"": ""onsite"", ""company"": ""Nimbus Networks"", ""location"": ""Kolkata"", ""min_experience_years"": 10, ""salary_lpa_max"": null}",yes,All 6 fields checked against the post; correct; salary not stated -> null
+train-0682,"We at Ekta Analytics are looking for a SEO Specialist. Weekends off and 24 paid leaves per year. Referral bonus of ₹10,000 for every successful hire. Good communication skills in English and Hindi are a plus. This is a work-from-office role. About us: we build products used by lakhs of customers across India. 2-5 years of experience. Salary: ₹7-12 LPA. The office is in Noida. Responsibilities include plan and run campaigns. You will plan and run campaigns and create engaging content. Apply now and our team will get back to you.","{""role_category"": ""marketing"", ""work_mode"": ""onsite"", ""company"": ""Ekta Analytics"", ""location"": ""Noida"", ""min_experience_years"": 2, ""salary_lpa_max"": 12}",yes,All 6 fields checked against the post; correct; salary range -> max; experience range -> minimum
+train-0457,"Trident Technologies ko ek Accountant chahiye. Key kaam: handle statutory filings, prepare financial reports. Flexible timings, 5 days a week. Notice period: up to 15 days. Why join us: fast growth, a friendly team and ownership of your work. payroll software mein 4 years ka experience zaroori hai. Good to have: payroll software, recruitment. Yeh ek hybrid role hai. You will manage the hiring process and close monthly books. Location: Chennai. Weekends off and 24 paid leaves per year. About us: we build products used by lakhs of customers across India. Apply karein, hamari team aapse contact karegi.","{""role_category"": ""finance_hr"", ""work_mode"": ""hybrid"", ""company"": ""Trident Technologies"", ""location"": ""Chennai"", ""min_experience_years"": 4, ""salary_lpa_max"": null}",yes,All 6 fields checked against the post; correct; salary not stated -> null
+train-0545,"We at Vega Networks are looking for a Graphic Designer. Notice period: up to 45 days. We offer 8 LPA for the right candidate. Referral bonus of ₹20,000 for every successful hire. Weekends off and 24 paid leaves per year. Good communication skills in English and Hindi are a plus. The company was founded in 2016. At least 3 years of experience in prototyping. The interview has 3 rounds. Good to have: Illustrator, prototyping. Onsite position, 5 days in office. Perks: health insurance, learning budget and flexible timings. Team size: 37 people. The office is in Surat. Why join us: fast growth, a friendly team and ownership of your work. Interested candidates can apply with an updated CV.","{""role_category"": ""design"", ""work_mode"": ""onsite"", ""company"": ""Vega Networks"", ""location"": ""Surat"", ""min_experience_years"": 3, ""salary_lpa_max"": 8}",yes,All 6 fields checked against the post; correct
+train-1237,"We at Arjun Technologies are looking for a Digital Marketing Executive. The interview has 4 rounds. Notice period: up to 15 days. Perks: health insurance, learning budget and flexible timings. We have 7 open positions. This is a fully remote role. Responsibilities include create engaging content. About us: we build products used by lakhs of customers across India. Budget: Rs. 1-3.5 LPA depending on experience. The company was founded in 2018. Minimum 1 year of experience required. Good communication skills in English and Hindi are a plus. Interested candidates can apply with an updated CV.","{""role_category"": ""marketing"", ""work_mode"": ""remote"", ""company"": ""Arjun Technologies"", ""location"": null, ""min_experience_years"": 1, ""salary_lpa_max"": 3.5}",yes,All 6 fields checked against the post; correct; no city in post -> null; salary range -> max
+train-1442,"We at Mitra Retail are looking for a Android Developer. Good to have: React, Git. Skills: React, Python, Kotlin. Weekends off and 24 paid leaves per year. The company was founded in 2016. Good communication skills in English and Hindi are a plus. Budget: Rs. 7.5-10.5 LPA depending on experience. Team size: 11 people. Notice period: up to 60 days. About us: we build products used by lakhs of customers across India. Onsite position, 5 days in office. The office is in Indore. You will write clean, tested code and build and maintain scalable services. Send your resume to apply.","{""role_category"": ""software_engineering"", ""work_mode"": ""onsite"", ""company"": ""Mitra Retail"", ""location"": ""Indore"", ""min_experience_years"": null, ""salary_lpa_max"": 10.5}",yes,All 6 fields checked against the post; correct; salary range -> max; experience not stated -> null
+train-0612,"We at Nimbus Networks are looking for a Sales Executive. Good communication skills in English and Hindi are a plus. Flexible timings, 5 days a week. The company was founded in 2011. Referral bonus of ₹20,000 for every successful hire. Work from home is allowed for this role. Skills: presentation skills, CRM tools, cold calling. About us: we build products used by lakhs of customers across India. Perks: health insurance, learning budget and flexible timings. We have 3 open positions. You will hit monthly targets and follow up with leads. Why join us: fast growth, a friendly team and ownership of your work. Good to have: presentation skills, CRM tools. Budget: Rs. 5.5-7.5 LPA depending on experience. Weekends off and 24 paid leaves per year. Responsibilities include hit monthly targets. Minimum 3 years of experience required. Team size: 23 people. Send your resume to apply.","{""role_category"": ""sales"", ""work_mode"": ""remote"", ""company"": ""Nimbus Networks"", ""location"": null, ""min_experience_years"": 3, ""salary_lpa_max"": 7.5}",yes,All 6 fields checked against the post; correct; no city in post -> null; salary range -> max; work from home -> remote
+test-0052,"Indus Cloud ko ek Digital Marketing Executive chahiye. We have 7 open positions. SEO mein 2 years ka experience zaroori hai. Team size: 36 people. Working days: 5 days a week. Hindi aur English dono mein communication zaroori hai. Job location Vadodara hai. Good to have: copywriting, email marketing. About us: we build products used by lakhs of customers across India. Perks: health insurance, learning budget and flexible timings. The company was founded in 2018. Weekends off and 24 paid leaves per year. The interview has 3 rounds. Skills: Google Ads, email marketing, Google Analytics. You will plan and run campaigns and grow organic traffic. CTC 8.5 LPA tak hai. Notice period: up to 45 days. Why join us: fast growth, a friendly team and ownership of your work. Apply karein, hamari team aapse contact karegi.","{""role_category"": ""marketing"", ""work_mode"": null, ""company"": ""Indus Cloud"", ""location"": ""Vadodara"", ""min_experience_years"": 2, ""salary_lpa_max"": 8.5}",yes,All 6 fields checked against the post; correct; work mode not stated -> null
+train-1048,"Company: Kaveri Commerce
+Role: Visual Designer
+We have 7 open positions.
+Good communication skills in English and Hindi are a plus.
+8+ years of experience needed.
+About us: we build products used by lakhs of customers across India.
+Responsibilities include work closely with developers.
+Salary: ₹21-26 LPA.
+The company was founded in 2012.
+Perks: health insurance, learning budget and flexible timings.
+Location: Bangalore.
+Good to have: Illustrator, Figma.
+Referral bonus of ₹10,000 for every successful hire.
+The interview has 2 rounds.
+Notice period: up to 45 days.
+Skills: Photoshop, prototyping, design systems.
+Onsite position, 5 days in office.
+Team size: 15 people.
+Weekends off and 24 paid leaves per year.
+You will work closely with developers and run usability tests.
+Why join us: fast growth, a friendly team and ownership of your work.
+Working days: 5 days a week.
+Interested candidates can apply with an updated CV.","{""role_category"": ""design"", ""work_mode"": ""onsite"", ""company"": ""Kaveri Commerce"", ""location"": ""Bangalore"", ""min_experience_years"": 8, ""salary_lpa_max"": 26}",yes,All 6 fields checked against the post; correct; salary range -> max
+val-0079,"Company: Orbit Softworks
+Role: Graphic Designer
+Perks: health insurance, learning budget and flexible timings.
+Salary: ₹14.5-18.5 LPA.
+Why join us: fast growth, a friendly team and ownership of your work.
+This is a work-from-office role.
+Working days: 5 days a week.
+Good to have: Photoshop, Figma.
+Weekends off and 24 paid leaves per year.
+Notice period: up to 15 days.
+Requires 6 years of hands-on experience.
+Responsibilities include create wireframes and mockups.
+The interview has 4 rounds.
+Skills: Photoshop, design systems, Adobe XD.
+Location: Ahmedabad.
+We have 7 open positions.
+Team size: 40 people.
+Referral bonus of ₹10,000 for every successful hire.
+Send your resume to apply.","{""role_category"": ""design"", ""work_mode"": ""onsite"", ""company"": ""Orbit Softworks"", ""location"": ""Ahmedabad"", ""min_experience_years"": 6, ""salary_lpa_max"": 18.5}",yes,All 6 fields checked against the post; correct; salary range -> max
+train-0568,"Role: AI Engineer
+Hindi aur English dono mein communication zaroori hai.
+Good to have: Pandas, Power BI.
+Referral bonus of ₹10,000 for every successful hire.
+About us: we build products used by lakhs of customers across India.
+Working days: 5 days a week.
+You will train and evaluate models and clean and analyse large datasets.
+We have 6 open positions.
+CTC 21 LPA tak hai.
+Location: Vadodara.
+Weekends off and 24 paid leaves per year.
+Team size: 31 people.
+The company was founded in 2011.
+Why join us: fast growth, a friendly team and ownership of your work.
+Key kaam: clean and analyse large datasets, share insights with business teams.
+The interview has 2 rounds.
+Kam se kam 7 years ka experience chahiye.
+Perks: health insurance, learning budget and flexible timings.
+Skills: TensorFlow, Power BI, Spark.
+Apply karein, hamari team aapse contact karegi.","{""role_category"": ""data_ai"", ""work_mode"": null, ""company"": null, ""location"": ""Vadodara"", ""min_experience_years"": 7, ""salary_lpa_max"": 21}",yes,All 6 fields checked against the post; correct; no company name in post -> null; work mode not stated -> null
+train-0181,"Company: Bharat Finserv
+Role: Customer Support Lead
+Referral bonus of ₹20,000 for every successful hire.
+Skills: inventory planning, ERP, MIS reporting.
+100% remote position, work from anywhere in India.
+Why join us: fast growth, a friendly team and ownership of your work.
+Responsibilities include improve delivery timelines.
+The company was founded in 2019.
+Good to have: MIS reporting, SOP creation.
+Flexible timings, 5 days a week.
+Team size: 5 people.
+We have 6 open positions.
+The interview has 2 rounds.
+Our team is based in Nagpur.
+Weekends off and 24 paid leaves per year.
+2+ years of experience needed.
+About us: we build products used by lakhs of customers across India.
+You will improve delivery timelines and coordinate with vendors.
+Notice period: up to 15 days.
+Send your resume to apply.","{""role_category"": ""operations"", ""work_mode"": ""remote"", ""company"": ""Bharat Finserv"", ""location"": ""Nagpur"", ""min_experience_years"": 2, ""salary_lpa_max"": null}",yes,All 6 fields checked against the post; correct; salary not stated -> null
+test-0122,"Sahara Mobility mein DevOps Engineer ki vacancy hai. Why join us: fast growth, a friendly team and ownership of your work. The interview has 4 rounds. Perks: health insurance, learning budget and flexible timings. Flexible timings, 5 days a week. Notice period: up to 45 days. Referral bonus of ₹20,000 for every successful hire. Team size: 6 people. Good to have: SQL, Git. Location: Vadodara. Weekends off and 24 paid leaves per year. Yeh ek hybrid role hai. Hindi aur English dono mein communication zaroori hai. The company was founded in 2012. We have 2 open positions. Skills: REST APIs, SQL, Python. Key kaam: build and maintain scalable services, deploy features with the team. You will build and maintain scalable services and write clean, tested code. About us: we build products used by lakhs of customers across India. Apply karein, hamari team aapse contact karegi.","{""role_category"": ""software_engineering"", ""work_mode"": ""hybrid"", ""company"": ""Sahara Mobility"", ""location"": ""Vadodara"", ""min_experience_years"": null, ""salary_lpa_max"": null}",yes,All 6 fields checked against the post; correct; salary not stated -> null; experience not stated -> null
+train-0400,"Trident Solutions is hiring a Product Designer. Why join us: fast growth, a friendly team and ownership of your work. Perks: health insurance, learning budget and flexible timings. Flexible timings, 5 days a week. The interview has 3 rounds. Team size: 32 people. Skills: Photoshop, design systems, Illustrator. Package: 18 to 22 lakh per annum. Good communication skills in English and Hindi are a plus. Requires 7 years of hands-on experience. Weekends off and 24 paid leaves per year. You will create wireframes and mockups and maintain the design system. 100% remote position, work from anywhere in India. Our team is based in Pune. Responsibilities include maintain the design system. We have 1 open positions. Referral bonus of ₹20,000 for every successful hire. The company was founded in 2019. Good to have: Adobe XD, design systems. Interested candidates can apply with an updated CV.","{""role_category"": ""design"", ""work_mode"": ""remote"", ""company"": ""Trident Solutions"", ""location"": ""Pune"", ""min_experience_years"": 7, ""salary_lpa_max"": 22}",yes,All 6 fields checked against the post; correct; salary range -> max
+train-0647,"Ganga Cloud ko ek Visual Designer chahiye. Kam se kam 5 years ka experience chahiye. We have 6 open positions. The interview has 2 rounds. Salary best in industry. You will create wireframes and mockups and run usability tests. Team size: 39 people. Skills: prototyping, Adobe XD, Photoshop. Why join us: fast growth, a friendly team and ownership of your work. Notice period: up to 15 days. Job location Jaipur hai. Hindi aur English dono mein communication zaroori hai. Yeh onsite position hai. Working days: 5 days a week. The company was founded in 2015. Interested ho to apna CV bhejein.","{""role_category"": ""design"", ""work_mode"": ""onsite"", ""company"": ""Ganga Cloud"", ""location"": ""Jaipur"", ""min_experience_years"": 5, ""salary_lpa_max"": null}",yes,All 6 fields checked against the post; correct; salary not stated -> null
+train-0301,"Role: AI Engineer
+Notice period: up to 30 days.
+Perks: health insurance, learning budget and flexible timings.
+Good communication skills in English and Hindi are a plus.
+Referral bonus of ₹10,000 for every successful hire.
+You will train and evaluate models and clean and analyse large datasets.
+About us: we build products used by lakhs of customers across India.
+The company was founded in 2020.
+Requires 4 years of hands-on experience.
+Location: Nagpur.
+Team size: 5 people.
+Weekends off and 24 paid leaves per year.
+Package: 10 to 14 lakh per annum.
+Onsite position, 5 days in office.
+Apply now and our team will get back to you.","{""role_category"": ""data_ai"", ""work_mode"": ""onsite"", ""company"": null, ""location"": ""Nagpur"", ""min_experience_years"": 4, ""salary_lpa_max"": 14}",yes,All 6 fields checked against the post; correct; no company name in post -> null; salary range -> max
+train-1202,"Company: Quantum Cloud
+Role: Associate Product Manager
+We have 5 open positions.
+Weekends off and 24 paid leaves per year.
+Key kaam: work with engineering and design, track product metrics.
+Freshers bhi apply kar sakte hain.
+Why join us: fast growth, a friendly team and ownership of your work.
+Referral bonus of ₹5,000 for every successful hire.
+The company was founded in 2017.
+Good to have: SQL, user research.
+The interview has 3 rounds.
+Notice period: up to 30 days.
+CTC 12 LPA tak hai.
+Working days: 5 days a week.
+You will work with engineering and design and track product metrics.
+Location: Kochi.
+Hindi aur English dono mein communication zaroori hai.
+Skills: user research, stakeholder management, roadmapping.
+Team size: 31 people.
+Yeh onsite position hai.
+Perks: health insurance, learning budget and flexible timings.
+About us: we build products used by lakhs of customers across India.
+Immediate joiners ko preference milegi.","{""role_category"": ""product"", ""work_mode"": ""onsite"", ""company"": ""Quantum Cloud"", ""location"": ""Kochi"", ""min_experience_years"": 0, ""salary_lpa_max"": 12}",yes,All 6 fields checked against the post; correct; fresher -> 0
+train-0892,"Ganga Softworks is hiring a AI Engineer. Good communication skills in English and Hindi are a plus. About us: we build products used by lakhs of customers across India. The company was founded in 2016. You will train and evaluate models and clean and analyse large datasets. Weekends off and 24 paid leaves per year. Flexible timings, 5 days a week. Why join us: fast growth, a friendly team and ownership of your work. Skills: SQL, Tableau, Power BI. Package: 16 to 20 lakh per annum. We have 3 open positions. Responsibilities include clean and analyse large datasets. 4+ years of experience needed. Referral bonus of ₹20,000 for every successful hire. Team size: 6 people. The interview has 2 rounds. This is a fully remote role. Good to have: SQL, Pandas. Perks: health insurance, learning budget and flexible timings. Notice period: up to 30 days. Send your resume to apply.","{""role_category"": ""data_ai"", ""work_mode"": ""remote"", ""company"": ""Ganga Softworks"", ""location"": null, ""min_experience_years"": 4, ""salary_lpa_max"": 20}",yes,All 6 fields checked against the post; correct; no city in post -> null; salary range -> max
+train-0859,"Orbit Softworks is hiring a Digital Marketing Executive. We offer 5 LPA for the right candidate. Perks: health insurance, learning budget and flexible timings. Good communication skills in English and Hindi are a plus. Skills: copywriting, email marketing, Meta Ads. Team size: 29 people. The company was founded in 2014. Notice period: up to 60 days. Referral bonus of ₹5,000 for every successful hire. Requires 1 year of hands-on experience. Work from home is allowed for this role. Weekends off and 24 paid leaves per year. Send your resume to apply.","{""role_category"": ""marketing"", ""work_mode"": ""remote"", ""company"": ""Orbit Softworks"", ""location"": null, ""min_experience_years"": 1, ""salary_lpa_max"": 5}",yes,All 6 fields checked against the post; correct; no city in post -> null; work from home -> remote
+train-0563,"Company: Nimbus Cloud
+Role: Sales Executive
+Good to have: cold calling, negotiation.
+Team size: 7 people.
+Flexible timings, 5 days a week.
+Weekends off and 24 paid leaves per year.
+Hybrid model hai, hafte mein 2-3 din office aana hoga.
+Salary 8-11 LPA tak milegi.
+Hindi aur English dono mein communication zaroori hai.
+Location: Indore.
+B2B sales mein 2 years ka experience zaroori hai.
+Referral bonus of ₹10,000 for every successful hire.
+About us: we build products used by lakhs of customers across India.
+Notice period: up to 30 days.
+You will follow up with leads and manage the sales pipeline.
+Why join us: fast growth, a friendly team and ownership of your work.
+The interview has 2 rounds.
+Immediate joiners ko preference milegi.","{""role_category"": ""sales"", ""work_mode"": ""hybrid"", ""company"": ""Nimbus Cloud"", ""location"": ""Indore"", ""min_experience_years"": 2, ""salary_lpa_max"": 11}",yes,All 6 fields checked against the post; correct; salary range -> max
+train-1331,"Company: Sarthi Systems
+Role: HR Recruiter
+We have 8 open positions.
+Key kaam: close monthly books, manage the hiring process.
+You will handle statutory filings and close monthly books.
+Perks: health insurance, learning budget and flexible timings.
+Yeh 100% remote position hai.
+Weekends off and 24 paid leaves per year.
+Team size: 18 people.
+Why join us: fast growth, a friendly team and ownership of your work.
+Flexible timings, 5 days a week.
+The interview has 3 rounds.
+Hindi aur English dono mein communication zaroori hai.
+The company was founded in 2013.
+About us: we build products used by lakhs of customers across India.
+Skills: financial modelling, payroll software, recruitment.
+CTC 8 LPA tak hai.
+Referral bonus of ₹20,000 for every successful hire.
+Notice period: up to 60 days.
+Good to have: financial modelling, recruitment.
+Immediate joiners ko preference milegi.","{""role_category"": ""finance_hr"", ""work_mode"": ""remote"", ""company"": ""Sarthi Systems"", ""location"": null, ""min_experience_years"": null, ""salary_lpa_max"": 8}",yes,All 6 fields checked against the post; correct; no city in post -> null; experience not stated -> null
+train-0172,"Company: Meghna Ventures
+Role: Operations Manager
+Office se kaam karna hoga, work from office role hai.
+The company was founded in 2017.
+Weekends off and 24 paid leaves per year.
+Hindi aur English dono mein communication zaroori hai.
+Notice period: up to 60 days.
+Team size: 11 people.
+Perks: health insurance, learning budget and flexible timings.
+CTC 8.5 LPA tak hai.
+The interview has 4 rounds.
+vendor management mein 1 year ka experience zaroori hai.
+Location: Bhubaneswar.
+About us: we build products used by lakhs of customers across India.
+Good to have: MIS reporting, ERP.
+Working days: 5 days a week.
+Immediate joiners ko preference milegi.","{""role_category"": ""operations"", ""work_mode"": ""onsite"", ""company"": ""Meghna Ventures"", ""location"": ""Bhubaneswar"", ""min_experience_years"": 1, ""salary_lpa_max"": 8.5}",yes,All 6 fields checked against the post; correct
+train-0581,"Company: Indus Commerce
+Role: Product Manager
+5+ years of experience needed.
+Notice period: up to 30 days.
+Flexible timings, 5 days a week.
+Good communication skills in English and Hindi are a plus.
+Referral bonus of ₹20,000 for every successful hire.
+Weekends off and 24 paid leaves per year.
+100% remote position, work from anywhere in India.
+Team size: 13 people.
+The company was founded in 2015.
+About us: we build products used by lakhs of customers across India.
+Perks: health insurance, learning budget and flexible timings.
+You will own the product roadmap and work with engineering and design.
+CTC up to 23 LPA.
+Interested candidates can apply with an updated CV.","{""role_category"": ""product"", ""work_mode"": ""remote"", ""company"": ""Indus Commerce"", ""location"": null, ""min_experience_years"": 5, ""salary_lpa_max"": 23}",yes,All 6 fields checked against the post; correct; no city in post -> null
+train-0779,"Rudra Systems mein SEO Specialist ki vacancy hai. About us: we build products used by lakhs of customers across India. Working days: 5 days a week. Perks: health insurance, learning budget and flexible timings. Team size: 13 people. The company was founded in 2016. Hindi aur English dono mein communication zaroori hai. Salary best in industry. The interview has 4 rounds. Weekends off and 24 paid leaves per year. Why join us: fast growth, a friendly team and ownership of your work. Referral bonus of ₹10,000 for every successful hire. We have 1 open positions. You will track campaign ROI and create engaging content. Location: Bengaluru. Good to have: SEO, copywriting. Key kaam: grow organic traffic, track campaign ROI. Notice period: up to 15 days. Skills: Google Analytics, Google Ads, Meta Ads. Immediate joiners ko preference milegi.","{""role_category"": ""marketing"", ""work_mode"": null, ""company"": ""Rudra Systems"", ""location"": ""Bengaluru"", ""min_experience_years"": null, ""salary_lpa_max"": null}",yes,All 6 fields checked against the post; correct; work mode not stated -> null; salary not stated -> null; experience not stated -> null
+train-0950,"Lotus Ventures ko ek Inside Sales Representative chahiye. About us: we build products used by lakhs of customers across India. The interview has 2 rounds. Kam se kam 3 years ka experience chahiye. We have 4 open positions. Flexible timings, 5 days a week. Weekends off and 24 paid leaves per year. Job location Gurgaon hai. Hybrid model hai, hafte mein 2-3 din office aana hoga. Package 5.5 se 8.5 lakh per annum (LPA) tak. Referral bonus of ₹20,000 for every successful hire. Hindi aur English dono mein communication zaroori hai. Immediate joiners ko preference milegi.","{""role_category"": ""sales"", ""work_mode"": ""hybrid"", ""company"": ""Lotus Ventures"", ""location"": ""Gurgaon"", ""min_experience_years"": 3, ""salary_lpa_max"": 8.5}",yes,All 6 fields checked against the post; correct; salary range -> max
+train-0626,"Company: Sarthi Retail
+Role: Performance Marketing Manager
+Skills: Google Analytics, Meta Ads, SEO.
+We have 6 open positions.
+Referral bonus of ₹5,000 for every successful hire.
+Our team is based in Bangalore.
+2+ years of experience needed.
+Perks: health insurance, learning budget and flexible timings.
+Why join us: fast growth, a friendly team and ownership of your work.
+Weekends off and 24 paid leaves per year.
+About us: we build products used by lakhs of customers across India.
+100% remote position, work from anywhere in India.
+Team size: 8 people.
+The interview has 3 rounds.
+Good to have: copywriting, Meta Ads.
+Good communication skills in English and Hindi are a plus.
+Notice period: up to 15 days.
+Flexible timings, 5 days a week.
+Responsibilities include plan and run campaigns.
+Salary: ₹3-8 LPA.
+You will create engaging content and plan and run campaigns.
+Interested candidates can apply with an updated CV.","{""role_category"": ""marketing"", ""work_mode"": ""remote"", ""company"": ""Sarthi Retail"", ""location"": ""Bangalore"", ""min_experience_years"": 2, ""salary_lpa_max"": 8}",yes,All 6 fields checked against the post; correct; salary range -> max
+test-0097,"Dhruv Analytics is hiring a Associate Product Manager. 6-9 years of experience. Our team is based in Surat. About us: we build products used by lakhs of customers across India. Skills: stakeholder management, SQL, user research. The interview has 3 rounds. We have 6 open positions. Notice period: up to 60 days. Referral bonus of ₹20,000 for every successful hire. The company was founded in 2021. Weekends off and 24 paid leaves per year. You will write clear specs and work with engineering and design. 100% remote position, work from anywhere in India. Good communication skills in English and Hindi are a plus. CTC up to 22 LPA. Send your resume to apply.","{""role_category"": ""product"", ""work_mode"": ""remote"", ""company"": ""Dhruv Analytics"", ""location"": ""Surat"", ""min_experience_years"": 6, ""salary_lpa_max"": 22}",yes,All 6 fields checked against the post; correct; experience range -> minimum
+train-0221,"Pixel Health mein Performance Marketing Manager ki vacancy hai. Notice period: up to 15 days. Yeh 100% remote position hai. Key kaam: plan and run campaigns, create engaging content. You will track campaign ROI and create engaging content. Flexible timings, 5 days a week. Team Gurugram mein based hai. 2.5 se 4.5 saal ka experience hona chahiye. About us: we build products used by lakhs of customers across India. Referral bonus of ₹20,000 for every successful hire. CTC 14 LPA tak hai. Good to have: Google Analytics, Google Ads. We have 8 open positions. Weekends off and 24 paid leaves per year. Immediate joiners ko preference milegi.","{""role_category"": ""marketing"", ""work_mode"": ""remote"", ""company"": ""Pixel Health"", ""location"": ""Gurugram"", ""min_experience_years"": 2.5, ""salary_lpa_max"": 14}",yes,All 6 fields checked against the post; correct; experience range -> minimum
+train-0200,"Company: Rudra Networks
+Role: Product Designer
+The company was founded in 2019.
+About us: we build products used by lakhs of customers across India.
+We have 5 open positions.
+Location: Ahmedabad.
+Good to have: Illustrator, Adobe XD.
+Weekends off and 24 paid leaves per year.
+Hindi aur English dono mein communication zaroori hai.
+The interview has 2 rounds.
+Why join us: fast growth, a friendly team and ownership of your work.
+CTC 11 LPA tak hai.
+Working days: 5 days a week.
+Key kaam: run usability tests, maintain the design system.
+Perks: health insurance, learning budget and flexible timings.
+You will run usability tests and work closely with developers.
+Referral bonus of ₹5,000 for every successful hire.
+Notice period: up to 60 days.
+Kam se kam 3 years ka experience chahiye.
+Skills: design systems, Illustrator, Adobe XD.
+Roz office aana padega.
+Team size: 7 people.
+Interested ho to apna CV bhejein.","{""role_category"": ""design"", ""work_mode"": ""onsite"", ""company"": ""Rudra Networks"", ""location"": ""Ahmedabad"", ""min_experience_years"": 3, ""salary_lpa_max"": 11}",yes,All 6 fields checked against the post; correct
+train-1114,"Pixel Analytics is hiring a Content Marketer. We offer 11 LPA for the right candidate. The company was founded in 2022. Good communication skills in English and Hindi are a plus. Skills: copywriting, email marketing, Meta Ads. The office is in Jaipur. Working days: 5 days a week. The interview has 3 rounds. Why join us: fast growth, a friendly team and ownership of your work. Perks: health insurance, learning budget and flexible timings. Weekends off and 24 paid leaves per year. You will track campaign ROI and plan and run campaigns. Responsibilities include grow organic traffic. Team size: 23 people. Referral bonus of ₹5,000 for every successful hire. Notice period: up to 60 days. Requires 1 year of hands-on experience. About us: we build products used by lakhs of customers across India. Good to have: SEO, Meta Ads. We have 3 open positions. Apply now and our team will get back to you.","{""role_category"": ""marketing"", ""work_mode"": null, ""company"": ""Pixel Analytics"", ""location"": ""Jaipur"", ""min_experience_years"": 1, ""salary_lpa_max"": 11}",yes,All 6 fields checked against the post; correct; work mode not stated -> null
+train-0155,"Orbit Cloud ko ek Financial Analyst chahiye. The interview has 2 rounds. Referral bonus of ₹5,000 for every successful hire. Key kaam: handle statutory filings, close monthly books. Working days: 5 days a week. Notice period: up to 15 days. Hindi aur English dono mein communication zaroori hai. You will prepare financial reports and manage the hiring process. Weekends off and 24 paid leaves per year. We have 7 open positions. About us: we build products used by lakhs of customers across India. Freshers bhi apply kar sakte hain. Good to have: GST, Excel. Job location Gurgaon hai. Perks: health insurance, learning budget and flexible timings. Team size: 9 people. Yeh onsite position hai. Skills: financial modelling, recruitment, Tally. Interested ho to apna CV bhejein.","{""role_category"": ""finance_hr"", ""work_mode"": ""onsite"", ""company"": ""Orbit Cloud"", ""location"": ""Gurgaon"", ""min_experience_years"": 0, ""salary_lpa_max"": null}",yes,All 6 fields checked against the post; correct; salary not stated -> null; fresher -> 0
+val-0071,"Company: Kaveri Cloud
+Role: UI/UX Designer
+Why join us: fast growth, a friendly team and ownership of your work.
+Referral bonus of ₹20,000 for every successful hire.
+Good to have: design systems, prototyping.
+Notice period: up to 15 days.
+We have 3 open positions.
+Freshers bhi apply kar sakte hain.
+Key kaam: run usability tests, create wireframes and mockups.
+Team size: 10 people.
+You will run usability tests and create wireframes and mockups.
+Fully remote role hai, ghar se kaam kar sakte hain.
+Perks: health insurance, learning budget and flexible timings.
+Salary 1.5-4.5 LPA tak milegi.
+Hindi aur English dono mein communication zaroori hai.
+The interview has 4 rounds.
+About us: we build products used by lakhs of customers across India.
+Flexible timings, 5 days a week.
+Skills: Photoshop, Adobe XD, design systems.
+Apply karein, hamari team aapse contact karegi.","{""role_category"": ""design"", ""work_mode"": ""remote"", ""company"": ""Kaveri Cloud"", ""location"": null, ""min_experience_years"": 0, ""salary_lpa_max"": 4.5}",yes,All 6 fields checked against the post; correct; no city in post -> null; salary range -> max; fresher -> 0
+train-1391,"Swift Mobility ko ek Warehouse Supervisor chahiye. Team size: 31 people. We have 7 open positions. Weekends off and 24 paid leaves per year. Location: Lucknow. Good to have: vendor management, inventory planning. The interview has 3 rounds. CTC 9.5 LPA tak hai. You will keep daily operations running smoothly and prepare weekly reports. Hindi aur English dono mein communication zaroori hai. Referral bonus of ₹10,000 for every successful hire. Office se kaam karna hoga, work from office role hai. Perks: health insurance, learning budget and flexible timings. Immediate joiners ko preference milegi.","{""role_category"": ""operations"", ""work_mode"": ""onsite"", ""company"": ""Swift Mobility"", ""location"": ""Lucknow"", ""min_experience_years"": null, ""salary_lpa_max"": 9.5}",yes,All 6 fields checked against the post; correct; experience not stated -> null
+test-0011,"Orbit Systems is hiring a Customer Support Lead. You will improve delivery timelines and prepare weekly reports. Minimum 6 months of experience required. Weekends off and 24 paid leaves per year. Team size: 9 people. Perks: health insurance, learning budget and flexible timings. Skills: SOP creation, MIS reporting, inventory planning. Salary: ₹2-6 LPA. The interview has 4 rounds. Good communication skills in English and Hindi are a plus. Work from home is allowed for this role. Our team is based in Noida. Interested candidates can apply with an updated CV.","{""role_category"": ""operations"", ""work_mode"": ""remote"", ""company"": ""Orbit Systems"", ""location"": ""Noida"", ""min_experience_years"": 0.5, ""salary_lpa_max"": 6}",yes,All 6 fields checked against the post; correct; salary range -> max; months converted to years; work from home -> remote
+train-0726,"We at Meghna Digital are looking for a Digital Marketing Executive. The interview has 3 rounds. Responsibilities include create engaging content. You will create engaging content and grow organic traffic. Notice period: up to 15 days. 100% remote position, work from anywhere in India. Salary: ₹2-7 LPA. Our team is based in Vadodara. We have 4 open positions. Team size: 19 people. Perks: health insurance, learning budget and flexible timings. Good communication skills in English and Hindi are a plus. Skills: Google Analytics, copywriting, SEO. Referral bonus of ₹10,000 for every successful hire. Why join us: fast growth, a friendly team and ownership of your work. About us: we build products used by lakhs of customers across India. Interested candidates can apply with an updated CV.","{""role_category"": ""marketing"", ""work_mode"": ""remote"", ""company"": ""Meghna Digital"", ""location"": ""Vadodara"", ""min_experience_years"": null, ""salary_lpa_max"": 7}",yes,All 6 fields checked against the post; correct; salary range -> max; experience not stated -> null
+train-0792,"Company: Tarang Health
+Role: Financial Analyst
+The interview has 4 rounds.
+Weekends off and 24 paid leaves per year.
+Good to have: Tally, financial modelling.
+We have 4 open positions.
+Office se kaam karna hoga, work from office role hai.
+Key kaam: manage the hiring process, close monthly books.
+Skills: GST, Excel, payroll software.
+Location: Surat.
+Perks: health insurance, learning budget and flexible timings.
+Salary 3-7 LPA tak milegi.
+Working days: 5 days a week.
+Notice period: up to 15 days.
+Team size: 9 people.
+You will handle statutory filings and manage the hiring process.
+Immediate joiners ko preference milegi.","{""role_category"": ""finance_hr"", ""work_mode"": ""onsite"", ""company"": ""Tarang Health"", ""location"": ""Surat"", ""min_experience_years"": null, ""salary_lpa_max"": 7}",yes,All 6 fields checked against the post; correct; salary range -> max; experience not stated -> null
+train-1135,"Falcon Commerce is hiring a iOS Developer. About us: we build products used by lakhs of customers across India. Perks: health insurance, learning budget and flexible timings. The interview has 2 rounds. Weekends off and 24 paid leaves per year. Working days: 5 days a week. Team size: 32 people. We have 5 open positions. You will deploy features with the team and write clean, tested code. The office is in Chennai. Good communication skills in English and Hindi are a plus. CTC up to 18 LPA. Why join us: fast growth, a friendly team and ownership of your work. Onsite position, 5 days in office. 3+ years of experience needed. Interested candidates can apply with an updated CV.","{""role_category"": ""software_engineering"", ""work_mode"": ""onsite"", ""company"": ""Falcon Commerce"", ""location"": ""Chennai"", ""min_experience_years"": 3, ""salary_lpa_max"": 18}",yes,All 6 fields checked against the post; correct
+train-0821,"We at Bharat Ventures are looking for a Talent Acquisition Specialist. Referral bonus of ₹10,000 for every successful hire. Minimum 7 years of experience required. Flexible timings, 5 days a week. Why join us: fast growth, a friendly team and ownership of your work. Responsibilities include handle statutory filings. Skills: financial modelling, Tally, GST. You will close monthly books and handle statutory filings. Hybrid setup: 3 days in office, 2 days from home. The company was founded in 2018. Team size: 17 people. Perks: health insurance, learning budget and flexible timings. Salary: ₹14-17 LPA. Notice period: up to 45 days. Location: Surat. Weekends off and 24 paid leaves per year. We have 9 open positions. Good communication skills in English and Hindi are a plus. The interview has 3 rounds. Send your resume to apply.","{""role_category"": ""finance_hr"", ""work_mode"": ""hybrid"", ""company"": ""Bharat Ventures"", ""location"": ""Surat"", ""min_experience_years"": 7, ""salary_lpa_max"": 17}",yes,All 6 fields checked against the post; correct; salary range -> max
+test-0013,"Company: Bharat Networks
+Role: Data Scientist
+We have 2 open positions.
+Power BI mein 1 year ka experience zaroori hai.
+Weekends off and 24 paid leaves per year.
+Hindi aur English dono mein communication zaroori hai.
+Key kaam: share insights with business teams, train and evaluate models.
+Skills: Python, statistics, Power BI.
+The company was founded in 2020.
+Flexible timings, 5 days a week.
+Why join us: fast growth, a friendly team and ownership of your work.
+CTC 14 LPA tak hai.
+The interview has 2 rounds.
+Perks: health insurance, learning budget and flexible timings.
+Hybrid model hai, hafte mein 2-3 din office aana hoga.
+Referral bonus of ₹10,000 for every successful hire.
+Location: Kochi.
+Good to have: TensorFlow, Tableau.
+Apply karein, hamari team aapse contact karegi.","{""role_category"": ""data_ai"", ""work_mode"": ""hybrid"", ""company"": ""Bharat Networks"", ""location"": ""Kochi"", ""min_experience_years"": 1, ""salary_lpa_max"": 14}",yes,All 6 fields checked against the post; correct
+train-0230,"Company: Kaveri Cloud
+Role: QA Automation Engineer
+The company was founded in 2012.
+Why join us: fast growth, a friendly team and ownership of your work.
+Kam se kam 1 year ka experience chahiye.
+You will review pull requests and deploy features with the team.
+Location: Indore.
+Working days: 5 days a week.
+Notice period: up to 60 days.
+Good to have: Node.js, REST APIs.
+Hindi aur English dono mein communication zaroori hai.
+Yeh onsite position hai.
+Skills: AWS, Kotlin, Node.js.
+Weekends off and 24 paid leaves per year.
+Package 8 se 12 lakh per annum (LPA) tak.
+Perks: health insurance, learning budget and flexible timings.
+Key kaam: review pull requests, write clean, tested code.
+About us: we build products used by lakhs of customers across India.
+The interview has 3 rounds.
+Referral bonus of ₹10,000 for every successful hire.
+Team size: 23 people.
+Apply karein, hamari team aapse contact karegi.","{""role_category"": ""software_engineering"", ""work_mode"": ""onsite"", ""company"": ""Kaveri Cloud"", ""location"": ""Indore"", ""min_experience_years"": 1, ""salary_lpa_max"": 12}",yes,All 6 fields checked against the post; correct; salary range -> max
+train-0671,"Cobalt Mobility is hiring a SEO Specialist. We have 6 open positions. Weekends off and 24 paid leaves per year. Skills: SEO, copywriting, Meta Ads. The interview has 2 rounds. We offer 6.5 LPA for the right candidate. You will grow organic traffic and create engaging content. Team size: 38 people. The company was founded in 2022. Working days: 5 days a week. Responsibilities include grow organic traffic. The office is in Mumbai. Why join us: fast growth, a friendly team and ownership of your work. Minimum 6 months of experience required. Notice period: up to 60 days. Good to have: Google Ads, copywriting. Referral bonus of ₹10,000 for every successful hire. About us: we build products used by lakhs of customers across India. Perks: health insurance, learning budget and flexible timings. Good communication skills in English and Hindi are a plus. Interested candidates can apply with an updated CV.","{""role_category"": ""marketing"", ""work_mode"": null, ""company"": ""Cobalt Mobility"", ""location"": ""Mumbai"", ""min_experience_years"": 0.5, ""salary_lpa_max"": 6.5}",yes,All 6 fields checked against the post; correct; work mode not stated -> null; months converted to years
+train-1356,"We at Dhruv Cloud are looking for a Product Designer. Good communication skills in English and Hindi are a plus. Perks: health insurance, learning budget and flexible timings. Flexible timings, 5 days a week. Weekends off and 24 paid leaves per year. You will work closely with developers and run usability tests. Why join us: fast growth, a friendly team and ownership of your work. Good to have: Illustrator, prototyping. We have 4 open positions. Salary: ₹15-17 LPA. The company was founded in 2020. 4-7 years of experience. Location: Bangalore. Notice period: up to 15 days. About us: we build products used by lakhs of customers across India. Responsibilities include work closely with developers. Referral bonus of ₹20,000 for every successful hire. This is a hybrid role. Apply now and our team will get back to you.","{""role_category"": ""design"", ""work_mode"": ""hybrid"", ""company"": ""Dhruv Cloud"", ""location"": ""Bangalore"", ""min_experience_years"": 4, ""salary_lpa_max"": 17}",yes,All 6 fields checked against the post; correct; salary range -> max; experience range -> minimum
+train-0422,"Swift Technologies is hiring a AI Engineer. Skills: Tableau, Pandas, Spark. Responsibilities include share insights with business teams. Notice period: up to 15 days. The office is in Gurgaon. The interview has 2 rounds. Good to have: statistics, TensorFlow. Perks: health insurance, learning budget and flexible timings. Team size: 18 people. We have 4 open positions. About us: we build products used by lakhs of customers across India. Working days: 5 days a week. Requires 4 years of hands-on experience. Weekends off and 24 paid leaves per year. Salary will be discussed during the interview. This is a work-from-office role. Good communication skills in English and Hindi are a plus. The company was founded in 2014. Referral bonus of ₹20,000 for every successful hire. Interested candidates can apply with an updated CV.","{""role_category"": ""data_ai"", ""work_mode"": ""onsite"", ""company"": ""Swift Technologies"", ""location"": ""Gurgaon"", ""min_experience_years"": 4, ""salary_lpa_max"": null}",yes,All 6 fields checked against the post; correct; salary not stated -> null
+train-0630,"We at Amber Mobility are looking for a Data Analyst. The interview has 3 rounds. You will train and evaluate models and build dashboards and reports. Referral bonus of ₹10,000 for every successful hire. Office location will be shared after shortlisting. About us: we build products used by lakhs of customers across India. Why join us: fast growth, a friendly team and ownership of your work. Responsibilities include build dashboards and reports. Weekends off and 24 paid leaves per year. Good communication skills in English and Hindi are a plus. The company was founded in 2010. We have 9 open positions. Team size: 37 people. Working days: 5 days a week. CTC up to 8 LPA. Good to have: Tableau, Python. Onsite position, 5 days in office. Perks: health insurance, learning budget and flexible timings. Skills: Spark, SQL, TensorFlow. Notice period: up to 15 days. Interested candidates can apply with an updated CV.","{""role_category"": ""data_ai"", ""work_mode"": ""onsite"", ""company"": ""Amber Mobility"", ""location"": null, ""min_experience_years"": null, ""salary_lpa_max"": 8}",yes,All 6 fields checked against the post; correct; no city in post -> null; experience not stated -> null
+train-1338,"Tarang Labs ko ek Key Account Manager chahiye. Weekends off and 24 paid leaves per year. Perks: health insurance, learning budget and flexible timings. We have 2 open positions. Salary 9.5-12.5 LPA tak milegi. Hindi aur English dono mein communication zaroori hai. Job location Gurugram hai. Key kaam: follow up with leads, bring in new clients. Notice period: up to 15 days. Flexible timings, 5 days a week. Yeh ek hybrid role hai. About us: we build products used by lakhs of customers across India. 4 se 6 saal ka experience hona chahiye. The interview has 4 rounds. Good to have: negotiation, cold calling. Interested ho to apna CV bhejein.","{""role_category"": ""sales"", ""work_mode"": ""hybrid"", ""company"": ""Tarang Labs"", ""location"": ""Gurugram"", ""min_experience_years"": 4, ""salary_lpa_max"": 12.5}",yes,All 6 fields checked against the post; correct; salary range -> max; experience range -> minimum
+train-0515,"Ek growing logistics startup ko Backend Developer chahiye. The interview has 2 rounds. Working days: 5 days a week. Location: Delhi. Why join us: fast growth, a friendly team and ownership of your work. Perks: health insurance, learning budget and flexible timings. Yeh onsite position hai. Key kaam: deploy features with the team, build and maintain scalable services. Skills: Git, Python, SQL. Kam se kam 2 years ka experience chahiye. We have 8 open positions. Salary 13.5-16.5 LPA tak milegi. Notice period: up to 45 days. Hindi aur English dono mein communication zaroori hai. Weekends off and 24 paid leaves per year. Good to have: AWS, Java. Immediate joiners ko preference milegi.","{""role_category"": ""software_engineering"", ""work_mode"": ""onsite"", ""company"": null, ""location"": ""Delhi"", ""min_experience_years"": 2, ""salary_lpa_max"": 16.5}",yes,All 6 fields checked against the post; correct; no company name in post -> null; salary range -> max
+train-1342,"We at Zenith Commerce are looking for a Frontend Developer. Good to have: Python, Java. Salary: ₹5-10 LPA. This is a work-from-office role. The interview has 4 rounds. We have 1 open positions. Working days: 5 days a week. Good communication skills in English and Hindi are a plus. The company was founded in 2018. Perks: health insurance, learning budget and flexible timings. Freshers can apply. You will review pull requests and deploy features with the team. Skills: Kotlin, Java, SQL. Responsibilities include deploy features with the team. About us: we build products used by lakhs of customers across India. Location: Nagpur. Apply now and our team will get back to you.","{""role_category"": ""software_engineering"", ""work_mode"": ""onsite"", ""company"": ""Zenith Commerce"", ""location"": ""Nagpur"", ""min_experience_years"": 0, ""salary_lpa_max"": 10}",yes,All 6 fields checked against the post; correct; salary range -> max; fresher -> 0
+train-1421,"Nimbus Labs is hiring a Visual Designer. Budget: Rs. 11-15 LPA depending on experience. Good communication skills in English and Hindi are a plus. Flexible timings, 5 days a week. Our team is based in Surat. Weekends off and 24 paid leaves per year. The company was founded in 2015. Perks: health insurance, learning budget and flexible timings. About us: we build products used by lakhs of customers across India. Why join us: fast growth, a friendly team and ownership of your work. Referral bonus of ₹10,000 for every successful hire. We have 8 open positions. You will work closely with developers and create wireframes and mockups. Responsibilities include maintain the design system. Requires 5 years of hands-on experience. Skills: Illustrator, Figma, Photoshop. This is a fully remote role. Apply now and our team will get back to you.","{""role_category"": ""design"", ""work_mode"": ""remote"", ""company"": ""Nimbus Labs"", ""location"": ""Surat"", ""min_experience_years"": 5, ""salary_lpa_max"": 15}",yes,All 6 fields checked against the post; correct; salary range -> max
+train-0253,"Company: Cobalt Systems
+Role: AI Engineer
+Perks: health insurance, learning budget and flexible timings.
+The company was founded in 2018.
+Key kaam: build dashboards and reports, share insights with business teams.
+You will clean and analyse large datasets and build dashboards and reports.
+Referral bonus of ₹5,000 for every successful hire.
+About us: we build products used by lakhs of customers across India.
+Working days: 5 days a week.
+Kam se kam 1 year ka experience chahiye.
+Package 3 se 7 lakh per annum (LPA) tak.
+Team size: 22 people.
+Good to have: PyTorch, TensorFlow.
+The interview has 4 rounds.
+Why join us: fast growth, a friendly team and ownership of your work.
+Roz office aana padega.
+Skills: statistics, TensorFlow, Python.
+Location: Surat.
+Notice period: up to 60 days.
+We have 3 open positions.
+Hindi aur English dono mein communication zaroori hai.
+Weekends off and 24 paid leaves per year.
+Immediate joiners ko preference milegi.","{""role_category"": ""data_ai"", ""work_mode"": ""onsite"", ""company"": ""Cobalt Systems"", ""location"": ""Surat"", ""min_experience_years"": 1, ""salary_lpa_max"": 7}",yes,All 6 fields checked against the post; correct; salary range -> max
+train-1496,"Falcon Networks mein Sales Executive ki vacancy hai. We have 3 open positions. Flexible timings, 5 days a week. Good to have: presentation skills, cold calling. Hybrid model hai, hafte mein 2-3 din office aana hoga. The company was founded in 2020. Kam se kam 2 years ka experience chahiye. Notice period: up to 45 days. Hindi aur English dono mein communication zaroori hai. The interview has 2 rounds. Key kaam: bring in new clients, manage the sales pipeline. About us: we build products used by lakhs of customers across India. Job location Mumbai hai. Weekends off and 24 paid leaves per year. CTC 11 LPA tak hai. Immediate joiners ko preference milegi.","{""role_category"": ""sales"", ""work_mode"": ""hybrid"", ""company"": ""Falcon Networks"", ""location"": ""Mumbai"", ""min_experience_years"": 2, ""salary_lpa_max"": 11}",yes,All 6 fields checked against the post; correct
+train-1498,"Indus Technologies is hiring a Visual Designer. This is a work-from-office role. Good to have: Figma, Photoshop. Perks: health insurance, learning budget and flexible timings. Referral bonus of ₹5,000 for every successful hire. CTC up to 11 LPA. Skills: Illustrator, prototyping, Figma. The interview has 3 rounds. Minimum 4 years of experience required. The company was founded in 2015. Good communication skills in English and Hindi are a plus. Office location will be shared after shortlisting. Notice period: up to 30 days. About us: we build products used by lakhs of customers across India. Team size: 36 people. We have 4 open positions. You will create wireframes and mockups and maintain the design system. Apply now and our team will get back to you.","{""role_category"": ""design"", ""work_mode"": ""onsite"", ""company"": ""Indus Technologies"", ""location"": null, ""min_experience_years"": 4, ""salary_lpa_max"": 11}",yes,All 6 fields checked against the post; correct; no city in post -> null
+test-0151,"Aarav Ventures mein AI Engineer ki vacancy hai. Skills: Pandas, statistics, TensorFlow. Job location Mumbai hai. Referral bonus of ₹20,000 for every successful hire. Why join us: fast growth, a friendly team and ownership of your work. Good to have: PyTorch, TensorFlow. About us: we build products used by lakhs of customers across India. Hindi aur English dono mein communication zaroori hai. You will share insights with business teams and build dashboards and reports. Perks: health insurance, learning budget and flexible timings. Working days: 5 days a week. Weekends off and 24 paid leaves per year. We have 5 open positions. The company was founded in 2015. Salary 8-10 LPA tak milegi. Team size: 34 people. The interview has 3 rounds. Notice period: up to 15 days. Key kaam: train and evaluate models, build dashboards and reports. Apply karein, hamari team aapse contact karegi.","{""role_category"": ""data_ai"", ""work_mode"": null, ""company"": ""Aarav Ventures"", ""location"": ""Mumbai"", ""min_experience_years"": null, ""salary_lpa_max"": 10}",yes,All 6 fields checked against the post; correct; work mode not stated -> null; salary range -> max; experience not stated -> null
+train-0622,"Ganga Commerce mein Inside Sales Representative ki vacancy hai. Notice period: up to 60 days. Job location Chennai hai. The interview has 2 rounds. Why join us: fast growth, a friendly team and ownership of your work. Hindi aur English dono mein communication zaroori hai. Skills: B2B sales, presentation skills, negotiation. Weekends off and 24 paid leaves per year. Salary 8-12 LPA tak milegi. Hybrid setup: kuch din ghar se, kuch din office se. You will bring in new clients and manage the sales pipeline. Perks: health insurance, learning budget and flexible timings. The company was founded in 2016. Team size: 13 people. Good to have: cold calling, negotiation. We have 6 open positions. Kam se kam 2 years ka experience chahiye. Key kaam: manage the sales pipeline, hit monthly targets. Immediate joiners ko preference milegi.","{""role_category"": ""sales"", ""work_mode"": ""hybrid"", ""company"": ""Ganga Commerce"", ""location"": ""Chennai"", ""min_experience_years"": 2, ""salary_lpa_max"": 12}",yes,All 6 fields checked against the post; correct; salary range -> max
+train-0494,"Company: Zenith Commerce
+Role: Key Account Manager
+We offer 6 LPA for the right candidate.
+Perks: health insurance, learning budget and flexible timings.
+Weekends off and 24 paid leaves per year.
+Why join us: fast growth, a friendly team and ownership of your work.
+Good to have: B2B sales, lead generation.
+Responsibilities include follow up with leads.
+Good communication skills in English and Hindi are a plus.
+The company was founded in 2016.
+100% remote position, work from anywhere in India.
+Send your resume to apply.","{""role_category"": ""sales"", ""work_mode"": ""remote"", ""company"": ""Zenith Commerce"", ""location"": null, ""min_experience_years"": null, ""salary_lpa_max"": 6}",yes,All 6 fields checked against the post; correct; no city in post -> null; experience not stated -> null
+train-1233,"Rudra Finserv is hiring a Senior Full Stack Engineer. Notice period: up to 15 days. Flexible timings, 5 days a week. The company was founded in 2011. Team size: 27 people. Weekends off and 24 paid leaves per year. The interview has 4 rounds. Skills: Kotlin, Java, REST APIs. We have 2 open positions. Hybrid setup: 3 days in office, 2 days from home. 7+ years of experience needed. Budget: Rs. 23-27 LPA depending on experience. Good communication skills in English and Hindi are a plus. Referral bonus of ₹10,000 for every successful hire. About us: we build products used by lakhs of customers across India. Responsibilities include review pull requests. Good to have: React, Git. Location: Lucknow. You will write clean, tested code and build and maintain scalable services. Send your resume to apply.","{""role_category"": ""software_engineering"", ""work_mode"": ""hybrid"", ""company"": ""Rudra Finserv"", ""location"": ""Lucknow"", ""min_experience_years"": 7, ""salary_lpa_max"": 27}",yes,All 6 fields checked against the post; correct; salary range -> max
+train-1258,"Kaveri Labs is hiring a Supply Chain Analyst. We have 7 open positions. Skills: inventory planning, MIS reporting, Excel. Perks: health insurance, learning budget and flexible timings. About us: we build products used by lakhs of customers across India. Notice period: up to 15 days. Weekends off and 24 paid leaves per year. You will coordinate with vendors and improve delivery timelines. Responsibilities include keep daily operations running smoothly. Flexible timings, 5 days a week. Good communication skills in English and Hindi are a plus. CTC up to 8 LPA. The company was founded in 2022. Freshers can apply. Work from home is allowed for this role. Good to have: MIS reporting, SOP creation. The interview has 4 rounds. Team size: 15 people. Send your resume to apply.","{""role_category"": ""operations"", ""work_mode"": ""remote"", ""company"": ""Kaveri Labs"", ""location"": null, ""min_experience_years"": 0, ""salary_lpa_max"": 8}",yes,All 6 fields checked against the post; correct; no city in post -> null; fresher -> 0; work from home -> remote
+train-0910,"Company: Tarang Cloud
+Role: Backend Developer
+Skills: AWS, React, Docker.
+Flexible timings, 5 days a week.
+About us: we build products used by lakhs of customers across India.
+Weekends off and 24 paid leaves per year.
+We have 8 open positions.
+Team size: 8 people.
+Referral bonus of ₹20,000 for every successful hire.
+Minimum 10 years of experience required.
+The company was founded in 2016.
+Responsibilities include review pull requests.
+You will write clean, tested code and deploy features with the team.
+Good to have: REST APIs, Git.
+Notice period: up to 30 days.
+100% remote position, work from anywhere in India.
+CTC up to 31 LPA.
+Why join us: fast growth, a friendly team and ownership of your work.
+Apply now and our team will get back to you.","{""role_category"": ""software_engineering"", ""work_mode"": ""remote"", ""company"": ""Tarang Cloud"", ""location"": null, ""min_experience_years"": 10, ""salary_lpa_max"": 31}",yes,All 6 fields checked against the post; correct; no city in post -> null
+test-0165,"We at Swift Cloud are looking for a Supply Chain Analyst. Team size: 12 people. Good to have: SOP creation, vendor management. Referral bonus of ₹20,000 for every successful hire. Why join us: fast growth, a friendly team and ownership of your work. About us: we build products used by lakhs of customers across India. Good communication skills in English and Hindi are a plus. You will improve delivery timelines and coordinate with vendors. Budget: Rs. 2.5-5.5 LPA depending on experience. Skills: inventory planning, vendor management, MIS reporting. The interview has 2 rounds. Freshers can apply. Responsibilities include prepare weekly reports. Notice period: up to 30 days. Flexible timings, 5 days a week. The company was founded in 2013. Work from home is allowed for this role. Send your resume to apply.","{""role_category"": ""operations"", ""work_mode"": ""remote"", ""company"": ""Swift Cloud"", ""location"": null, ""min_experience_years"": 0, ""salary_lpa_max"": 5.5}",yes,All 6 fields checked against the post; correct; no city in post -> null; salary range -> max; fresher -> 0; work from home -> remote
+train-0260,"Company: Nova Softworks
+Role: Graphic Designer
+Flexible timings, 5 days a week.
+Team size: 20 people.
+Good to have: Illustrator, Figma.
+Referral bonus of ₹10,000 for every successful hire.
+Weekends off and 24 paid leaves per year.
+Skills: Photoshop, Figma, Illustrator.
+Notice period: up to 15 days.
+Good communication skills in English and Hindi are a plus.
+Perks: health insurance, learning budget and flexible timings.
+Why join us: fast growth, a friendly team and ownership of your work.
+2+ years of experience needed.
+About us: we build products used by lakhs of customers across India.
+Responsibilities include work closely with developers.
+The company was founded in 2017.
+The interview has 3 rounds.
+100% remote position, work from anywhere in India.
+Salary: ₹11-13 LPA.
+You will run usability tests and maintain the design system.
+Send your resume to apply.","{""role_category"": ""design"", ""work_mode"": ""remote"", ""company"": ""Nova Softworks"", ""location"": null, ""min_experience_years"": 2, ""salary_lpa_max"": 13}",yes,All 6 fields checked against the post; correct; no city in post -> null; salary range -> max
+test-0130,"Company: Rudra Commerce
+Role: DevOps Engineer
+Perks: health insurance, learning budget and flexible timings.
+The interview has 2 rounds.
+Weekends off and 24 paid leaves per year.
+Team size: 29 people.
+Team Jaipur mein based hai.
+Key kaam: review pull requests, deploy features with the team.
+Work from home allowed hai.
+Referral bonus of ₹20,000 for every successful hire.
+Fresher welcome hain.
+About us: we build products used by lakhs of customers across India.
+Why join us: fast growth, a friendly team and ownership of your work.
+Skills: Git, Docker, AWS.
+The company was founded in 2011.
+Notice period: up to 60 days.
+Salary 11-13 LPA tak milegi.
+Good to have: Kotlin, Python.
+You will review pull requests and deploy features with the team.
+Hindi aur English dono mein communication zaroori hai.
+Immediate joiners ko preference milegi.","{""role_category"": ""software_engineering"", ""work_mode"": ""remote"", ""company"": ""Rudra Commerce"", ""location"": ""Jaipur"", ""min_experience_years"": 0, ""salary_lpa_max"": 13}",yes,All 6 fields checked against the post; correct; salary range -> max; fresher -> 0; work from home -> remote
+train-1259,"Company: Sarthi Solutions
+Role: Graphic Designer
+Perks: health insurance, learning budget and flexible timings.
+About us: we build products used by lakhs of customers across India.
+The company was founded in 2016.
+Requires 2 years of hands-on experience.
+Good communication skills in English and Hindi are a plus.
+Flexible timings, 5 days a week.
+Referral bonus of ₹5,000 for every successful hire.
+Notice period: up to 60 days.
+You will maintain the design system and run usability tests.
+We offer 7 LPA for the right candidate.
+We have 3 open positions.
+Why join us: fast growth, a friendly team and ownership of your work.
+100% remote position, work from anywhere in India.
+Weekends off and 24 paid leaves per year.
+Interested candidates can apply with an updated CV.","{""role_category"": ""design"", ""work_mode"": ""remote"", ""company"": ""Sarthi Solutions"", ""location"": null, ""min_experience_years"": 2, ""salary_lpa_max"": 7}",yes,All 6 fields checked against the post; correct; no city in post -> null
+train-0441,"We at Falcon Health are looking for a Logistics Coordinator. Team size: 19 people. Why join us: fast growth, a friendly team and ownership of your work. Perks: health insurance, learning budget and flexible timings. Notice period: up to 30 days. Good to have: SOP creation, vendor management. About us: we build products used by lakhs of customers across India. Good communication skills in English and Hindi are a plus. 0-1 years of experience is fine. This is a fully remote role. We have 9 open positions. Our team is based in Pune. The company was founded in 2014. Skills: ERP, SOP creation, Excel. Referral bonus of ₹5,000 for every successful hire. Weekends off and 24 paid leaves per year. You will prepare weekly reports and improve delivery timelines. We offer 8 LPA for the right candidate. Responsibilities include coordinate with vendors. Flexible timings, 5 days a week. The interview has 2 rounds. Apply now and our team will get back to you.","{""role_category"": ""operations"", ""work_mode"": ""remote"", ""company"": ""Falcon Health"", ""location"": ""Pune"", ""min_experience_years"": 0, ""salary_lpa_max"": 8}",yes,All 6 fields checked against the post; correct; experience range -> minimum
+test-0127,"We at Ganga Commerce are looking for a SEO Specialist. Referral bonus of ₹5,000 for every successful hire. Skills: SEO, copywriting, Google Ads. The interview has 3 rounds. Office location will be shared after shortlisting. Budget: Rs. 9.5-11.5 LPA depending on experience. Notice period: up to 15 days. Why join us: fast growth, a friendly team and ownership of your work. Good to have: email marketing, copywriting. Perks: health insurance, learning budget and flexible timings. You will create engaging content and grow organic traffic. The company was founded in 2022. Responsibilities include grow organic traffic. We have 4 open positions. Flexible timings, 5 days a week. This is a hybrid role. Weekends off and 24 paid leaves per year. 2.5-3.5 years of experience. About us: we build products used by lakhs of customers across India. Team size: 33 people. Good communication skills in English and Hindi are a plus. Apply now and our team will get back to you.","{""role_category"": ""marketing"", ""work_mode"": ""hybrid"", ""company"": ""Ganga Commerce"", ""location"": null, ""min_experience_years"": 2.5, ""salary_lpa_max"": 11.5}",yes,All 6 fields checked against the post; correct; no city in post -> null; salary range -> max; experience range -> minimum
+train-0652,"Kaveri Digital mein Product Manager ki vacancy hai. The company was founded in 2017. Weekends off and 24 paid leaves per year. Referral bonus of ₹20,000 for every successful hire. Package 11 se 16 lakh per annum (LPA) tak. Yeh onsite position hai. 2 se 3 saal ka experience hona chahiye. Hindi aur English dono mein communication zaroori hai. Location: Gurugram. Skills: A/B testing, stakeholder management, SQL. About us: we build products used by lakhs of customers across India. You will track product metrics and work with engineering and design. Team size: 39 people. Good to have: Jira, roadmapping. Apply karein, hamari team aapse contact karegi.","{""role_category"": ""product"", ""work_mode"": ""onsite"", ""company"": ""Kaveri Digital"", ""location"": ""Gurugram"", ""min_experience_years"": 2, ""salary_lpa_max"": 16}",yes,All 6 fields checked against the post; correct; salary range -> max; experience range -> minimum
+train-0777,"Sahara Labs is hiring a Backend Developer. Why join us: fast growth, a friendly team and ownership of your work. Referral bonus of ₹5,000 for every successful hire. Location: Kochi. You will review pull requests and build and maintain scalable services. Responsibilities include review pull requests. Package: 6 to 9 lakh per annum. Working days: 5 days a week. Good to have: Docker, REST APIs. We have 8 open positions. The company was founded in 2021. Good communication skills in English and Hindi are a plus. Candidates must work from the office. Team size: 6 people. Apply now and our team will get back to you.","{""role_category"": ""software_engineering"", ""work_mode"": ""onsite"", ""company"": ""Sahara Labs"", ""location"": ""Kochi"", ""min_experience_years"": null, ""salary_lpa_max"": 9}",yes,All 6 fields checked against the post; correct; salary range -> max; experience not stated -> null
+train-0904,"Tarang Cloud mein Visual Designer ki vacancy hai. The company was founded in 2014. Fully remote role hai, ghar se kaam kar sakte hain. Perks: health insurance, learning budget and flexible timings. Kam se kam 6 months ka experience chahiye. Hindi aur English dono mein communication zaroori hai. Key kaam: create wireframes and mockups, maintain the design system. Referral bonus of ₹20,000 for every successful hire. About us: we build products used by lakhs of customers across India. Skills: design systems, Illustrator, Figma. The interview has 3 rounds. Team size: 36 people. Good to have: Adobe XD, Figma. Flexible timings, 5 days a week. You will work closely with developers and create wireframes and mockups. Weekends off and 24 paid leaves per year. Notice period: up to 45 days. We have 2 open positions. CTC 6 LPA tak hai. Apply karein, hamari team aapse contact karegi.","{""role_category"": ""design"", ""work_mode"": ""remote"", ""company"": ""Tarang Cloud"", ""location"": null, ""min_experience_years"": 0.5, ""salary_lpa_max"": 6}",yes,All 6 fields checked against the post; correct; no city in post -> null; months converted to years
+train-0888,"We at Vega Networks are looking for a Backend Developer. Hybrid setup: 3 days in office, 2 days from home. You will deploy features with the team and build and maintain scalable services. Minimum 1.5 years of experience required. Flexible timings, 5 days a week. Referral bonus of ₹10,000 for every successful hire. Good to have: Node.js, Java. Team size: 9 people. We have 4 open positions. Perks: health insurance, learning budget and flexible timings. Notice period: up to 30 days. CTC up to 9 LPA. Responsibilities include review pull requests. The company was founded in 2013. Good communication skills in English and Hindi are a plus. The office is in Gurgaon. Why join us: fast growth, a friendly team and ownership of your work. Apply now and our team will get back to you.","{""role_category"": ""software_engineering"", ""work_mode"": ""hybrid"", ""company"": ""Vega Networks"", ""location"": ""Gurgaon"", ""min_experience_years"": 1.5, ""salary_lpa_max"": 9}",yes,All 6 fields checked against the post; correct
+train-1112,"Nova Networks is hiring a Data Scientist. Flexible timings, 5 days a week. Notice period: up to 15 days. Responsibilities include clean and analyse large datasets. Weekends off and 24 paid leaves per year. Good communication skills in English and Hindi are a plus. We have 7 open positions. The company was founded in 2015. You will clean and analyse large datasets and share insights with business teams. Budget: Rs. 14-19 LPA depending on experience. At least 5 years of experience in Power BI. The interview has 4 rounds. This is a fully remote role. Send your resume to apply.","{""role_category"": ""data_ai"", ""work_mode"": ""remote"", ""company"": ""Nova Networks"", ""location"": null, ""min_experience_years"": 5, ""salary_lpa_max"": 19}",yes,All 6 fields checked against the post; correct; no city in post -> null; salary range -> max
+train-0561,"Swift Labs is hiring a Payroll Executive. Onsite position, 5 days in office. Responsibilities include manage the hiring process. The office is in Coimbatore. Weekends off and 24 paid leaves per year. Perks: health insurance, learning budget and flexible timings. The interview has 4 rounds. You will close monthly books and handle statutory filings. The company was founded in 2011. We have 2 open positions. Team size: 27 people. About us: we build products used by lakhs of customers across India. Good to have: Tally, recruitment. At least 4 years of experience in Excel. Working days: 5 days a week. Salary: ₹12-15 LPA. Why join us: fast growth, a friendly team and ownership of your work. Interested candidates can apply with an updated CV.","{""role_category"": ""finance_hr"", ""work_mode"": ""onsite"", ""company"": ""Swift Labs"", ""location"": ""Coimbatore"", ""min_experience_years"": 4, ""salary_lpa_max"": 15}",yes,All 6 fields checked against the post; correct; salary range -> max
+train-0088,"Company: Meghna Digital
+Role: Full Stack Engineer
+Perks: health insurance, learning budget and flexible timings.
+You will review pull requests and deploy features with the team.
+This is a fully remote role.
+Skills: REST APIs, Python, Docker.
+Package: 12 to 16 lakh per annum.
+We have 6 open positions.
+2+ years of experience needed.
+Why join us: fast growth, a friendly team and ownership of your work.
+About us: we build products used by lakhs of customers across India.
+Referral bonus of ₹10,000 for every successful hire.
+Good to have: React, AWS.
+Send your resume to apply.","{""role_category"": ""software_engineering"", ""work_mode"": ""remote"", ""company"": ""Meghna Digital"", ""location"": null, ""min_experience_years"": 2, ""salary_lpa_max"": 16}",yes,All 6 fields checked against the post; correct; no city in post -> null; salary range -> max
+train-0417,"Ekta Retail is hiring a Product Analyst. Notice period: up to 60 days. Team size: 12 people. You will own the product roadmap and track product metrics. Referral bonus of ₹5,000 for every successful hire. We follow a hybrid work model. Good communication skills in English and Hindi are a plus. Good to have: A/B testing, SQL. Why join us: fast growth, a friendly team and ownership of your work. Responsibilities include work with engineering and design. Minimum 2 years of experience required. About us: we build products used by lakhs of customers across India. The company was founded in 2014. We offer 10 LPA for the right candidate. Weekends off and 24 paid leaves per year. The office is in Bengaluru. Flexible timings, 5 days a week. Apply now and our team will get back to you.","{""role_category"": ""product"", ""work_mode"": ""hybrid"", ""company"": ""Ekta Retail"", ""location"": ""Bengaluru"", ""min_experience_years"": 2, ""salary_lpa_max"": 10}",yes,All 6 fields checked against the post; correct
+val-0021,"Company: Ekta Mobility
+Role: Sales Executive
+Why join us: fast growth, a friendly team and ownership of your work.
+Weekends off and 24 paid leaves per year.
+We have 5 open positions.
+Notice period: up to 60 days.
+CTC 13 LPA tak hai.
+Perks: health insurance, learning budget and flexible timings.
+You will manage the sales pipeline and hit monthly targets.
+Referral bonus of ₹5,000 for every successful hire.
+The interview has 4 rounds.
+Key kaam: hit monthly targets, follow up with leads.
+Skills: presentation skills, negotiation, B2B sales.
+Flexible timings, 5 days a week.
+About us: we build products used by lakhs of customers across India.
+Team size: 31 people.
+The company was founded in 2020.
+Hindi aur English dono mein communication zaroori hai.
+Work from home allowed hai.
+3 se 5 saal ka experience hona chahiye.
+Good to have: CRM tools, presentation skills.
+Immediate joiners ko preference milegi.","{""role_category"": ""sales"", ""work_mode"": ""remote"", ""company"": ""Ekta Mobility"", ""location"": null, ""min_experience_years"": 3, ""salary_lpa_max"": 13}",yes,All 6 fields checked against the post; correct; no city in post -> null; experience range -> minimum; work from home -> remote
+train-1371,"Ekta Retail is hiring a Product Analyst. You will write clear specs and track product metrics. Budget: Rs. 14-16 LPA depending on experience. Notice period: up to 15 days. Responsibilities include track product metrics. 3-6 years of experience. Referral bonus of ₹10,000 for every successful hire. Perks: health insurance, learning budget and flexible timings. About us: we build products used by lakhs of customers across India. Good communication skills in English and Hindi are a plus. Work from home is allowed for this role. The company was founded in 2020. Flexible timings, 5 days a week. Skills: SQL, stakeholder management, user research. Why join us: fast growth, a friendly team and ownership of your work. Team size: 28 people. Weekends off and 24 paid leaves per year. Good to have: stakeholder management, A/B testing. The interview has 3 rounds. We have 1 open positions. Our team is based in Gurugram. Apply now and our team will get back to you.","{""role_category"": ""product"", ""work_mode"": ""remote"", ""company"": ""Ekta Retail"", ""location"": ""Gurugram"", ""min_experience_years"": 3, ""salary_lpa_max"": 16}",yes,All 6 fields checked against the post; correct; salary range -> max; experience range -> minimum; work from home -> remote
+val-0044,"We at Lotus Logistics are looking for a Performance Marketing Manager. Freshers can apply. We have 2 open positions. Good communication skills in English and Hindi are a plus. You will create engaging content and grow organic traffic. Notice period: up to 15 days. Team size: 8 people. Skills: SEO, copywriting, email marketing. We offer 5.5 LPA for the right candidate. About us: we build products used by lakhs of customers across India. The company was founded in 2013. Responsibilities include grow organic traffic. Location: Coimbatore. Weekends off and 24 paid leaves per year. This is a work-from-office role. Good to have: Meta Ads, email marketing. Referral bonus of ₹20,000 for every successful hire. Interested candidates can apply with an updated CV.","{""role_category"": ""marketing"", ""work_mode"": ""onsite"", ""company"": ""Lotus Logistics"", ""location"": ""Coimbatore"", ""min_experience_years"": 0, ""salary_lpa_max"": 5.5}",yes,All 6 fields checked against the post; correct; fresher -> 0
+val-0199,"Bharat Technologies mein Sales Executive ki vacancy hai. Good to have: CRM tools, cold calling. Referral bonus of ₹20,000 for every successful hire. We have 7 open positions. Key kaam: hit monthly targets, bring in new clients. Working days: 5 days a week. Team size: 9 people. Kam se kam 4 years ka experience chahiye. Job location Bhubaneswar hai. Why join us: fast growth, a friendly team and ownership of your work. You will follow up with leads and manage the sales pipeline. Package 9 se 14 lakh per annum (LPA) tak. Roz office aana padega. Apply karein, hamari team aapse contact karegi.","{""role_category"": ""sales"", ""work_mode"": ""onsite"", ""company"": ""Bharat Technologies"", ""location"": ""Bhubaneswar"", ""min_experience_years"": 4, ""salary_lpa_max"": 14}",yes,All 6 fields checked against the post; correct; salary range -> max
+train-0979,"Nimbus Softworks is hiring a HR Business Partner. Weekends off and 24 paid leaves per year. Referral bonus of ₹10,000 for every successful hire. Perks: health insurance, learning budget and flexible timings. You will prepare financial reports and manage the hiring process. We have 8 open positions. Good communication skills in English and Hindi are a plus. This is a hybrid role. Team size: 31 people. Responsibilities include prepare financial reports. Location: Mumbai. Why join us: fast growth, a friendly team and ownership of your work. Notice period: up to 45 days. Flexible timings, 5 days a week. The company was founded in 2014. Good to have: financial modelling, compliance. About us: we build products used by lakhs of customers across India. Skills: compliance, recruitment, payroll software. The interview has 4 rounds. Requires 10 years of hands-on experience. CTC up to 28 LPA. Send your resume to apply.","{""role_category"": ""finance_hr"", ""work_mode"": ""hybrid"", ""company"": ""Nimbus Softworks"", ""location"": ""Mumbai"", ""min_experience_years"": 10, ""salary_lpa_max"": 28}",yes,All 6 fields checked against the post; correct
+train-0166,"Amber Retail is hiring a AI Engineer. Why join us: fast growth, a friendly team and ownership of your work. About us: we build products used by lakhs of customers across India. Skills: TensorFlow, statistics, Python. Flexible timings, 5 days a week. We have 4 open positions. At least 3 years of experience in TensorFlow. Responsibilities include clean and analyse large datasets. The company was founded in 2012. The office is in Noida. Package: 11.5 to 16.5 lakh per annum. You will clean and analyse large datasets and build dashboards and reports. We follow a hybrid work model. Send your resume to apply.","{""role_category"": ""data_ai"", ""work_mode"": ""hybrid"", ""company"": ""Amber Retail"", ""location"": ""Noida"", ""min_experience_years"": 3, ""salary_lpa_max"": 16.5}",yes,All 6 fields checked against the post; correct; salary range -> max
+train-0554,"Company: Falcon Technologies
+Role: Motion Designer
+Team size: 14 people.
+Good communication skills in English and Hindi are a plus.
+Good to have: Figma, Photoshop.
+The company was founded in 2017.
+We offer 14 LPA for the right candidate.
+Referral bonus of ₹10,000 for every successful hire.
+Requires 4 years of hands-on experience.
+We have 3 open positions.
+Location: Indore.
+Flexible timings, 5 days a week.
+About us: we build products used by lakhs of customers across India.
+The interview has 2 rounds.
+Perks: health insurance, learning budget and flexible timings.
+We follow a hybrid work model.
+Responsibilities include create wireframes and mockups.
+Interested candidates can apply with an updated CV.","{""role_category"": ""design"", ""work_mode"": ""hybrid"", ""company"": ""Falcon Technologies"", ""location"": ""Indore"", ""min_experience_years"": 4, ""salary_lpa_max"": 14}",yes,All 6 fields checked against the post; correct
+train-0170,"Company: Nimbus Ventures
+Role: QA Automation Engineer
+About us: we build products used by lakhs of customers across India.
+The interview has 3 rounds.
+CTC 21 LPA tak hai.
+6 se 9 saal ka experience hona chahiye.
+Key kaam: deploy features with the team, review pull requests.
+Team size: 13 people.
+You will review pull requests and build and maintain scalable services.
+Good to have: AWS, Node.js.
+Flexible timings, 5 days a week.
+Work from home allowed hai.
+Notice period: up to 30 days.
+Referral bonus of ₹20,000 for every successful hire.
+Hindi aur English dono mein communication zaroori hai.
+Skills: Java, Docker, Kotlin.
+The company was founded in 2016.
+Why join us: fast growth, a friendly team and ownership of your work.
+We have 9 open positions.
+Weekends off and 24 paid leaves per year.
+Perks: health insurance, learning budget and flexible timings.
+Immediate joiners ko preference milegi.","{""role_category"": ""software_engineering"", ""work_mode"": ""remote"", ""company"": ""Nimbus Ventures"", ""location"": null, ""min_experience_years"": 6, ""salary_lpa_max"": 21}",yes,All 6 fields checked against the post; correct; no city in post -> null; experience range -> minimum; work from home -> remote
+train-1451,"A growing e-commerce startup is hiring a Credit Analyst. Notice period: up to 15 days. Budget: Rs. 4-9 LPA depending on experience. You will prepare financial reports and manage the hiring process. This is a hybrid role. Skills: GST, financial modelling, recruitment. Good to have: Excel, recruitment. Perks: health insurance, learning budget and flexible timings. We have 5 open positions. Why join us: fast growth, a friendly team and ownership of your work. Minimum 2 years of experience required. The office is in Delhi. Interested candidates can apply with an updated CV.","{""role_category"": ""finance_hr"", ""work_mode"": ""hybrid"", ""company"": null, ""location"": ""Delhi"", ""min_experience_years"": 2, ""salary_lpa_max"": 9}",yes,All 6 fields checked against the post; correct; no company name in post -> null; salary range -> max
+train-1317,"Vayu Ventures ko ek iOS Developer chahiye. Yeh ek hybrid role hai. CTC 24.5 LPA tak hai. The company was founded in 2017. Weekends off and 24 paid leaves per year. Skills: Docker, AWS, Git. Kam se kam 8 years ka experience chahiye. Flexible timings, 5 days a week. Perks: health insurance, learning budget and flexible timings. Hindi aur English dono mein communication zaroori hai. Location: Mumbai. Why join us: fast growth, a friendly team and ownership of your work. Referral bonus of ₹10,000 for every successful hire. Apply karein, hamari team aapse contact karegi.","{""role_category"": ""software_engineering"", ""work_mode"": ""hybrid"", ""company"": ""Vayu Ventures"", ""location"": ""Mumbai"", ""min_experience_years"": 8, ""salary_lpa_max"": 24.5}",yes,All 6 fields checked against the post; correct
+test-0077,"Cobalt Solutions is hiring a Product Manager. Why join us: fast growth, a friendly team and ownership of your work. We offer 17 LPA for the right candidate. The interview has 3 rounds. Office location will be shared after shortlisting. Team size: 32 people. Skills: user research, Jira, A/B testing. You will work with engineering and design and track product metrics. At least 5 years of experience in Jira. Perks: health insurance, learning budget and flexible timings. Good communication skills in English and Hindi are a plus. The company was founded in 2020. This is a hybrid role. Send your resume to apply.","{""role_category"": ""product"", ""work_mode"": ""hybrid"", ""company"": ""Cobalt Solutions"", ""location"": null, ""min_experience_years"": 5, ""salary_lpa_max"": 17}",yes,All 6 fields checked against the post; correct; no city in post -> null
