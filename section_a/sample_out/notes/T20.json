@@ -1,0 +1,45 @@
+{
+  "case_id": "C0017",
+  "doc_types": {
+    "D0042": "id_card",
+    "D0043": "address_proof",
+    "D0044": "salary_slip"
+  },
+  "extracted": {
+    "D0042": {
+      "name": "Sunita Yadav",
+      "dob": "1996-05-30",
+      "doc_date": null,
+      "monthly_income_inr": null,
+      "id_type": "aadhaar",
+      "id_number": "XXXX XXXX 9011"
+    },
+    "D0043": {
+      "name": "Sunita Yadav",
+      "dob": null,
+      "doc_date": "2026-11-11",
+      "monthly_income_inr": null,
+      "id_type": null,
+      "id_number": null
+    },
+    "D0044": {
+      "name": "Sunita Yadav",
+      "dob": null,
+      "doc_date": null,
+      "monthly_income_inr": null,
+      "id_type": null,
+      "id_number": null
+    }
+  },
+  "unmasked_aadhaar_docs": [],
+  "name_scores": {
+    "sunita yadav": 1.0
+  },
+  "id_format_checks": [
+    {
+      "id_type": "aadhaar",
+      "valid": true
+    }
+  ],
+  "failed_docs": {}
+}

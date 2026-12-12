@@ -1,0 +1,7 @@
+SALARY SLIP
+Company: Lotus Pharma
+Employee Name: Anita Joshi
+Month: October 2026
+Gross Salary: ₹100,800
+Deductions: ₹10,800
+Net Pay: ₹90,000

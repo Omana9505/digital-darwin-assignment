@@ -1,0 +1,6 @@
+ELECTRICITY BILL
+Consumer Name: Pooja Desai
+Consumer No: 934543046
+Service Address: 75, MG Road, Indore
+Bill Date: 11 November 2026
+Amount Due: Rs. 1,640/-

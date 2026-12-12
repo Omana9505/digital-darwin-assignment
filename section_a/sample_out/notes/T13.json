@@ -1,0 +1,27 @@
+{
+  "case_id": "C0013",
+  "doc_types": {
+    "D0033": "id_card"
+  },
+  "extracted": {
+    "D0033": {
+      "name": "Meera Shah",
+      "dob": "1990-01-19",
+      "doc_date": null,
+      "monthly_income_inr": null,
+      "id_type": "aadhaar",
+      "id_number": "XXXX XXXX 5919"
+    }
+  },
+  "unmasked_aadhaar_docs": [],
+  "name_scores": {
+    "meera shah": 1.0
+  },
+  "id_format_checks": [
+    {
+      "id_type": "aadhaar",
+      "valid": true
+    }
+  ],
+  "failed_docs": {}
+}

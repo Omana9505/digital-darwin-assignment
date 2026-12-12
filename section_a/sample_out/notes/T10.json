@@ -1,0 +1,45 @@
+{
+  "case_id": "C0010",
+  "doc_types": {
+    "D0024": "id_card",
+    "D0025": "address_proof",
+    "D0026": "salary_slip"
+  },
+  "extracted": {
+    "D0024": {
+      "name": "Amit Verma",
+      "dob": "1989-02-03",
+      "doc_date": null,
+      "monthly_income_inr": null,
+      "id_type": "aadhaar",
+      "id_number": "XXXX XXXX 1976"
+    },
+    "D0025": {
+      "name": "Amit Verma",
+      "dob": null,
+      "doc_date": "2026-11-11",
+      "monthly_income_inr": null,
+      "id_type": null,
+      "id_number": null
+    },
+    "D0026": {
+      "name": "Amit Verma",
+      "dob": null,
+      "doc_date": null,
+      "monthly_income_inr": 50000.0,
+      "id_type": null,
+      "id_number": null
+    }
+  },
+  "unmasked_aadhaar_docs": [],
+  "name_scores": {
+    "amit verma": 1.0
+  },
+  "id_format_checks": [
+    {
+      "id_type": "aadhaar",
+      "valid": true
+    }
+  ],
+  "failed_docs": {}
+}

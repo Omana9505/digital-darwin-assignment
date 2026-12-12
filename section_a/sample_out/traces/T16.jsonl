@@ -1,0 +1,4 @@
+{"step": 1, "agent": "orchestrator", "event": "plan", "tool": null, "args": {"intent": "decide_case", "case_id": "C9999", "question": null, "plan": ["classifier_agent", "extractor_agent", "verifier_agent"], "lookups": [{"tool": "case_get", "args": {"case_id": "C9999"}}]}, "status": "ok", "latency_ms": 0}
+{"step": 2, "agent": "orchestrator", "event": "tool_call", "tool": "case_get", "args": {"case_id": "C9999"}, "status": "ok", "latency_ms": 0}
+{"step": 3, "agent": "orchestrator", "event": "tool_result", "tool": "case_get", "args": {"result": "{\"found\": false, \"case_id\": \"C9999\"}"}, "status": "ok", "latency_ms": 1}
+{"step": 4, "agent": "orchestrator", "event": "final", "tool": null, "args": {"status": "abstained", "decision": null, "reason_codes": [], "llm_calls": 1, "llm": "mock", "citations": []}, "status": "ok", "latency_ms": 0}

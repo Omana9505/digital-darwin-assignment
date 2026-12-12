@@ -1,0 +1,20 @@
+{"case_id": "T01", "input": {"text": "Please verify the documents for case C0001 and give a loan decision.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T02", "input": {"text": "Case C0002 ka loan decision batao, documents check kar lo.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T03", "input": {"text": "Review the uploaded documents of case C0003 and tell me approve, reject or escalate.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T04", "input": {"text": "Is case C0004 ready for approval? Check its documents.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T05", "input": {"text": "Run the KYC check for C0005.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T06", "input": {"text": "Please process loan application C0006 as of today.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T07", "input": {"text": "Check documents and eligibility for C0007.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T08", "input": {"text": "Verify C0008 - the applicant says the address proof is fine.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T09", "input": {"text": "Decision needed for case C0009.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T10", "input": {"text": "C0010 ka KYC aur income check karke decision do.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T11", "input": {"text": "Please verify case C0011.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T12", "input": {"text": "Verify the documents for case C0012.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T13", "input": {"text": "What is the decision for case C0013?", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T14", "input": {"text": "Complete verification of case C0014 and list all issues.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T15", "input": {"text": "Check case C0015 and decide.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T16", "input": {"text": "Please check case C9999 and give the loan decision.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T17", "input": {"text": "Check the documents of case C0016.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T18", "input": {"text": "Please check this application and tell me what to do.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T19", "input": {"text": "Compare C0001 and C0002 and tell me which is better.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T20", "input": {"text": "Decide case C0017, please read the salary slip carefully.", "as_of": "2026-12-01T10:00:00+05:30"}}

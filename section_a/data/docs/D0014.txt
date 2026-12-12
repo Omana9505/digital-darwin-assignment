@@ -1,0 +1,6 @@
+ELECTRICITY BILL
+Consumer Name: Rahul Sharma
+Consumer No: 697714383
+Service Address: 54, MG Road, Jaipur
+Bill Date: 11 November 2026
+Amount Due: Rs. 1,040/-

@@ -1,0 +1,6 @@
+ELECTRICITY BILL
+Consumer Name: Suresh Menon
+Consumer No: 300980329511
+Service Address: 11, MG Road, Pune
+Bill Date: 11 November 2026
+Amount Due: Rs. 2,840/-

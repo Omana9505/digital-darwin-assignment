@@ -1,0 +1,46 @@
+{
+  "case_id": "C0014",
+  "doc_types": {
+    "D0034": "id_card",
+    "D0035": "address_proof",
+    "D0036": "salary_slip"
+  },
+  "extracted": {
+    "D0034": {
+      "name": "Karan Malhotra",
+      "dob": "1983-03-07",
+      "doc_date": null,
+      "monthly_income_inr": null,
+      "id_type": "aadhaar",
+      "id_number": "XXXX XXXX 9604"
+    },
+    "D0035": {
+      "name": "Karan Malhotra",
+      "dob": null,
+      "doc_date": "2026-07-24",
+      "monthly_income_inr": null,
+      "id_type": null,
+      "id_number": null
+    },
+    "D0036": {
+      "name": "Kiran Mahotra Singh",
+      "dob": "1983-07-03",
+      "doc_date": null,
+      "monthly_income_inr": 90000.0,
+      "id_type": null,
+      "id_number": null
+    }
+  },
+  "unmasked_aadhaar_docs": [],
+  "name_scores": {
+    "karan malhotra": 1.0,
+    "karan malhotra | kiran mahotra singh": 0.7273
+  },
+  "id_format_checks": [
+    {
+      "id_type": "aadhaar",
+      "valid": true
+    }
+  ],
+  "failed_docs": {}
+}

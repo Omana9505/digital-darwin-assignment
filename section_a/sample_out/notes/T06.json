@@ -1,0 +1,45 @@
+{
+  "case_id": "C0006",
+  "doc_types": {
+    "D0013": "id_card",
+    "D0014": "address_proof",
+    "D0015": "salary_slip"
+  },
+  "extracted": {
+    "D0013": {
+      "name": "Rahul Sharma",
+      "dob": "1987-09-17",
+      "doc_date": null,
+      "monthly_income_inr": null,
+      "id_type": "aadhaar",
+      "id_number": "XXXX XXXX 1763"
+    },
+    "D0014": {
+      "name": "Rahul Sharma",
+      "dob": null,
+      "doc_date": "2026-11-11",
+      "monthly_income_inr": null,
+      "id_type": null,
+      "id_number": null
+    },
+    "D0015": {
+      "name": "Rahul Sharma",
+      "dob": null,
+      "doc_date": null,
+      "monthly_income_inr": 90000.0,
+      "id_type": null,
+      "id_number": null
+    }
+  },
+  "unmasked_aadhaar_docs": [],
+  "name_scores": {
+    "rahul sharma": 1.0
+  },
+  "id_format_checks": [
+    {
+      "id_type": "aadhaar",
+      "valid": true
+    }
+  ],
+  "failed_docs": {}
+}

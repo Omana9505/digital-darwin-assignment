@@ -1,0 +1,6 @@
+ELECTRICITY BILL
+Consumer Name: Neha Gupta
+Consumer No: 339701014
+Service Address: 75, MG Road, Lucknow
+Bill Date: 11 November 2026
+Amount Due: Rs. 2,640/-

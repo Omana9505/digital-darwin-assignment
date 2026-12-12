@@ -1,0 +1,7 @@
+SALARY SLIP
+Company: Orbit Systems
+Employee Name: Divya Pillai
+Month: October 2026
+Gross Salary: ₹11,200
+Deductions: ₹1,200
+Net Pay: ₹10,000

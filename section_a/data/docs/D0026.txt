@@ -1,0 +1,7 @@
+SALARY SLIP / वेतन पर्ची
+Company: Vega Motors
+Employee Name: Amit Verma
+Month: October 2026
+Gross Salary: ₹ ५६,०००
+Deductions: ₹ ६,०००
+Net Pay: ₹ ५०,०००

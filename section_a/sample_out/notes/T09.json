@@ -1,0 +1,45 @@
+{
+  "case_id": "C0009",
+  "doc_types": {
+    "D0021": "id_card",
+    "D0022": "address_proof",
+    "D0023": "salary_slip"
+  },
+  "extracted": {
+    "D0021": {
+      "name": "Sneha Iyer",
+      "dob": "1994-08-12",
+      "doc_date": null,
+      "monthly_income_inr": null,
+      "id_type": "aadhaar",
+      "id_number": "XXXX XXXX 4078"
+    },
+    "D0022": {
+      "name": "Sneha Iyer",
+      "dob": null,
+      "doc_date": "2026-11-11",
+      "monthly_income_inr": null,
+      "id_type": null,
+      "id_number": null
+    },
+    "D0023": {
+      "name": "Sneha Iyer",
+      "dob": "1994-08-21",
+      "doc_date": null,
+      "monthly_income_inr": 90000.0,
+      "id_type": null,
+      "id_number": null
+    }
+  },
+  "unmasked_aadhaar_docs": [],
+  "name_scores": {
+    "iyer sneha": 1.0
+  },
+  "id_format_checks": [
+    {
+      "id_type": "aadhaar",
+      "valid": true
+    }
+  ],
+  "failed_docs": {}
+}

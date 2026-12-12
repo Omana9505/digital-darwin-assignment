@@ -1,0 +1,6 @@
+ELECTRICITY BILL
+Consumer Name: Vikram Patel
+Consumer No: 210655224
+Service Address: 82, MG Road, Kochi
+Bill Date: 2 September 2026
+Amount Due: Rs. 2,440/-

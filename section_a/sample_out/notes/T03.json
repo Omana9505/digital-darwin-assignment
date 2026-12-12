@@ -1,0 +1,36 @@
+{
+  "case_id": "C0003",
+  "doc_types": {
+    "D0006": "id_card",
+    "D0007": "address_proof"
+  },
+  "extracted": {
+    "D0006": {
+      "name": "ARJUN SINGH",
+      "dob": "1985-11-23",
+      "doc_date": null,
+      "monthly_income_inr": null,
+      "id_type": "pan",
+      "id_number": "SGBCP7851B"
+    },
+    "D0007": {
+      "name": "Arjun Singh",
+      "dob": null,
+      "doc_date": "2026-11-21",
+      "monthly_income_inr": null,
+      "id_type": null,
+      "id_number": null
+    }
+  },
+  "unmasked_aadhaar_docs": [],
+  "name_scores": {
+    "arjun singh": 1.0
+  },
+  "id_format_checks": [
+    {
+      "id_type": "pan",
+      "valid": true
+    }
+  ],
+  "failed_docs": {}
+}

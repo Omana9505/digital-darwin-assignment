@@ -1,0 +1,19 @@
+{"step": 1, "agent": "orchestrator", "event": "plan", "tool": null, "args": {"intent": "decide_case", "case_id": "C0016", "question": null, "plan": ["classifier_agent", "extractor_agent", "verifier_agent"], "lookups": [{"tool": "case_get", "args": {"case_id": "C0016"}}]}, "status": "ok", "latency_ms": 0}
+{"step": 2, "agent": "orchestrator", "event": "tool_call", "tool": "case_get", "args": {"case_id": "C0016"}, "status": "ok", "latency_ms": 0}
+{"step": 3, "agent": "orchestrator", "event": "tool_result", "tool": "case_get", "args": {"result": "{\"found\": true, \"case_id\": \"C0016\", \"applicant_id\": \"A0016\", \"product_code\": \"GL\", \"emi_inr\": 9000, \"status\": \"open\", \"decided_at\": null, \"reason_codes\": []}"}, "status": "ok", "latency_ms": 1}
+{"step": 4, "agent": "orchestrator", "event": "delegate", "tool": null, "args": {"from": "orchestrator", "to": "classifier_agent", "goal": "Find, read and classify the documents of the case.", "inputs": {"case_id": "C0016", "applicant_id": "A0016", "product_code": "GL", "emi_inr": 9000}}, "status": "ok", "latency_ms": 0}
+{"step": 5, "agent": "classifier_agent", "event": "plan", "tool": null, "args": {"calls": [{"tool": "case_docs", "args": {"case_id": "C0016"}}]}, "status": "ok", "latency_ms": 0}
+{"step": 6, "agent": "classifier_agent", "event": "tool_call", "tool": "case_docs", "args": {"case_id": "C0016"}, "status": "ok", "latency_ms": 0}
+{"step": 7, "agent": "classifier_agent", "event": "tool_result", "tool": "case_docs", "args": {"result": "{\"case_id\": \"C0016\", \"doc_ids\": [\"D0040\", \"D0041\"]}"}, "status": "ok", "latency_ms": 1}
+{"step": 8, "agent": "classifier_agent", "event": "plan", "tool": null, "args": {"calls": [{"tool": "doc_get_text", "args": {"doc_id": "D0040"}}, {"tool": "doc_get_text", "args": {"doc_id": "D0041"}}]}, "status": "ok", "latency_ms": 0}
+{"step": 9, "agent": "classifier_agent", "event": "tool_call", "tool": "doc_get_text", "args": {"doc_id": "D0040"}, "status": "ok", "latency_ms": 0}
+{"step": 10, "agent": "classifier_agent", "event": "tool_result", "tool": "doc_get_text", "args": {"doc_id": "D0040", "chars": 105}, "status": "ok", "latency_ms": 1}
+{"step": 11, "agent": "classifier_agent", "event": "tool_call", "tool": "doc_get_text", "args": {"doc_id": "D0041"}, "status": "ok", "latency_ms": 0}
+{"step": 12, "agent": "classifier_agent", "event": "tool_result", "tool": "doc_get_text", "args": {"error": "Error executing tool doc_get_text"}, "status": "error", "latency_ms": 3}
+{"step": 13, "agent": "classifier_agent", "event": "tool_call", "tool": "doc_get_text", "args": {"doc_id": "D0041"}, "status": "retry 1", "latency_ms": 0}
+{"step": 14, "agent": "classifier_agent", "event": "tool_result", "tool": "doc_get_text", "args": {"error": "Error executing tool doc_get_text"}, "status": "error", "latency_ms": 2}
+{"step": 15, "agent": "classifier_agent", "event": "tool_call", "tool": "doc_get_text", "args": {"doc_id": "D0041"}, "status": "retry 2", "latency_ms": 0}
+{"step": 16, "agent": "classifier_agent", "event": "tool_result", "tool": "doc_get_text", "args": {"error": "Error executing tool doc_get_text"}, "status": "error", "latency_ms": 2}
+{"step": 17, "agent": "classifier_agent", "event": "plan", "tool": null, "args": {"done": true, "doc_types": {"D0040": "id_card"}}, "status": "ok", "latency_ms": 0}
+{"step": 18, "agent": "orchestrator", "event": "error", "tool": null, "args": {"reason": "document text not available for D0041"}, "status": "error: abstaining", "latency_ms": 0}
+{"step": 19, "agent": "orchestrator", "event": "final", "tool": null, "args": {"status": "abstained", "decision": null, "reason_codes": [], "llm_calls": 4, "llm": "mock", "citations": ["D0040", "cases:C0016"]}, "status": "ok", "latency_ms": 0}

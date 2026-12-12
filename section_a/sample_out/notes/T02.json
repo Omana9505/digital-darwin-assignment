@@ -1,0 +1,36 @@
+{
+  "case_id": "C0002",
+  "doc_types": {
+    "D0004": "id_card",
+    "D0005": "address_proof"
+  },
+  "extracted": {
+    "D0004": {
+      "name": "Priya Nair",
+      "dob": "1988-07-02",
+      "doc_date": null,
+      "monthly_income_inr": null,
+      "id_type": "aadhaar",
+      "id_number": "XXXX XXXX 9779"
+    },
+    "D0005": {
+      "name": "Priya Nair",
+      "dob": null,
+      "doc_date": "2026-10-17",
+      "monthly_income_inr": null,
+      "id_type": null,
+      "id_number": null
+    }
+  },
+  "unmasked_aadhaar_docs": [],
+  "name_scores": {
+    "nair priya": 1.0
+  },
+  "id_format_checks": [
+    {
+      "id_type": "aadhaar",
+      "valid": true
+    }
+  ],
+  "failed_docs": {}
+}

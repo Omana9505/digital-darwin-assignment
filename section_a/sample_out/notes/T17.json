@@ -1,0 +1,13 @@
+{
+  "case_id": "C0016",
+  "doc_types": {
+    "D0040": "id_card"
+  },
+  "extracted": {},
+  "unmasked_aadhaar_docs": [],
+  "name_scores": {},
+  "id_format_checks": [],
+  "failed_docs": {
+    "D0041": "doc_get_text failed after 3 attempts: Error executing tool doc_get_text"
+  }
+}

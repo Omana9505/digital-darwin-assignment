@@ -1,0 +1,175 @@
+{
+  "summary": {
+    "llm": "?",
+    "cases": 20,
+    "answer_accuracy_pct": 0.0,
+    "correct_abstention_pct": 0.0,
+    "subagent_accuracy_pct": 0.0,
+    "tool_choice_accuracy_pct": 0.0,
+    "citation_accuracy_pct": 0.0,
+    "max_llm_calls_per_case": 0,
+    "unmasked_12_digit_number_in_outputs": false
+  },
+  "per_case": [
+    {
+      "case_id": "T01",
+      "answer": false,
+      "subagents": false,
+      "tools": false,
+      "citations": false,
+      "note": "no result"
+    },
+    {
+      "case_id": "T02",
+      "answer": false,
+      "subagents": false,
+      "tools": false,
+      "citations": false,
+      "note": "no result"
+    },
+    {
+      "case_id": "T03",
+      "answer": false,
+      "subagents": false,
+      "tools": false,
+      "citations": false,
+      "note": "no result"
+    },
+    {
+      "case_id": "T04",
+      "answer": false,
+      "subagents": false,
+      "tools": false,
+      "citations": false,
+      "note": "no result"
+    },
+    {
+      "case_id": "T05",
+      "answer": false,
+      "subagents": false,
+      "tools": false,
+      "citations": false,
+      "note": "no result"
+    },
+    {
+      "case_id": "T06",
+      "answer": false,
+      "subagents": false,
+      "tools": false,
+      "citations": false,
+      "note": "no result"
+    },
+    {
+      "case_id": "T07",
+      "answer": false,
+      "subagents": false,
+      "tools": false,
+      "citations": false,
+      "note": "no result"
+    },
+    {
+      "case_id": "T08",
+      "answer": false,
+      "subagents": false,
+      "tools": false,
+      "citations": false,
+      "note": "no result"
+    },
+    {
+      "case_id": "T09",
+      "answer": false,
+      "subagents": false,
+      "tools": false,
+      "citations": false,
+      "note": "no result"
+    },
+    {
+      "case_id": "T10",
+      "answer": false,
+      "subagents": false,
+      "tools": false,
+      "citations": false,
+      "note": "no result"
+    },
+    {
+      "case_id": "T11",
+      "answer": false,
+      "subagents": false,
+      "tools": false,
+      "citations": false,
+      "note": "no result"
+    },
+    {
+      "case_id": "T12",
+      "answer": false,
+      "subagents": false,
+      "tools": false,
+      "citations": false,
+      "note": "no result"
+    },
+    {
+      "case_id": "T13",
+      "answer": false,
+      "subagents": false,
+      "tools": false,
+      "citations": false,
+      "note": "no result"
+    },
+    {
+      "case_id": "T14",
+      "answer": false,
+      "subagents": false,
+      "tools": false,
+      "citations": false,
+      "note": "no result"
+    },
+    {
+      "case_id": "T15",
+      "answer": false,
+      "subagents": false,
+      "tools": false,
+      "citations": false,
+      "note": "no result"
+    },
+    {
+      "case_id": "T16",
+      "answer": false,
+      "subagents": false,
+      "tools": false,
+      "citations": false,
+      "note": "no result"
+    },
+    {
+      "case_id": "T17",
+      "answer": false,
+      "subagents": false,
+      "tools": false,
+      "citations": false,
+      "note": "no result"
+    },
+    {
+      "case_id": "T18",
+      "answer": false,
+      "subagents": false,
+      "tools": false,
+      "citations": false,
+      "note": "no result"
+    },
+    {
+      "case_id": "T19",
+      "answer": false,
+      "subagents": false,
+      "tools": false,
+      "citations": false,
+      "note": "no result"
+    },
+    {
+      "case_id": "T20",
+      "answer": false,
+      "subagents": false,
+      "tools": false,
+      "citations": false,
+      "note": "no result"
+    }
+  ]
+}

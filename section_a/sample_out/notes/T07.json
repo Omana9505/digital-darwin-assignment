@@ -1,0 +1,45 @@
+{
+  "case_id": "C0007",
+  "doc_types": {
+    "D0016": "id_card",
+    "D0017": "address_proof",
+    "D0018": "salary_slip"
+  },
+  "extracted": {
+    "D0016": {
+      "name": "Anita Joshi",
+      "dob": "1992-12-05",
+      "doc_date": null,
+      "monthly_income_inr": null,
+      "id_type": "aadhaar",
+      "id_number": "XXXX XXXX 9858"
+    },
+    "D0017": {
+      "name": "Anita Joshi",
+      "dob": null,
+      "doc_date": "2026-08-03",
+      "monthly_income_inr": null,
+      "id_type": null,
+      "id_number": null
+    },
+    "D0018": {
+      "name": "Anita Joshi",
+      "dob": null,
+      "doc_date": null,
+      "monthly_income_inr": 90000.0,
+      "id_type": null,
+      "id_number": null
+    }
+  },
+  "unmasked_aadhaar_docs": [],
+  "name_scores": {
+    "anita joshi": 1.0
+  },
+  "id_format_checks": [
+    {
+      "id_type": "aadhaar",
+      "valid": true
+    }
+  ],
+  "failed_docs": {}
+}
